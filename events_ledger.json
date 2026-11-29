@@ -2521,6 +2521,33 @@
    }
   },
   {
+   "id": "unlock:OP:2026-12-01",
+   "kind": "unlock",
+   "title": "آزادسازی OP",
+   "importance": "medium",
+   "at": "2026-12-01T19:00:00Z",
+   "symbol": "OP",
+   "tokens": 4473924.0,
+   "pct_circ": 0.1953,
+   "categories": [
+    "insiders"
+   ],
+   "source": "defillama-datasets emissions/optimism-foundation",
+   "first_seen": "2026-11-29T07:59:17Z",
+   "prices": {
+    "OP": {
+     "before": null,
+     "h24": null,
+     "d7": null
+    },
+    "BTC": {
+     "before": null,
+     "h24": null,
+     "d7": null
+    }
+   }
+  },
+  {
    "id": "nfp:2026-12-04",
    "kind": "nfp",
    "title": "اشتغال (Employment Situation)",
