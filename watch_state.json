@@ -115,7 +115,7 @@
   "mkt_BTC_2026-11-02T00:00:00+00:00": true,
   "stale_2026-11-03": true,
   "SOL": {
-    "last_px": 67.04
+    "last_px": 63.1
   },
   "re_SOL_2026-11-02T00:00:00+00:00": true,
   "stale_2026-11-04": true,
@@ -307,5 +307,19 @@
   "stale_2026-12-04": true,
   "shake_cross_AAVE_2026-12-04": true,
   "shake_cross_LINK_2026-12-04": true,
-  "shake_cross_SUI_2026-12-04": true
+  "shake_cross_SUI_2026-12-04": true,
+  "shake_cross_ONDO_2026-12-04": true,
+  "event_result_nfp:2026-12-04": {
+    "at": "2026-12-04T13:30:00+00:00",
+    "kind": "nfp",
+    "seen": "2026-12-04T18:21:58+00:00",
+    "expected": null,
+    "actual": null,
+    "p0": 52108.7,
+    "p30": 51883.4,
+    "chg30_pct": -0.432,
+    "lo": 51851.9,
+    "hi": 52750.5,
+    "venue": "okx"
+  }
 }
