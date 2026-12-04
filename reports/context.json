@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-02T22:03:55+00:00",
+ "generated": "2026-12-04T01:30:27+00:00",
  "rows": [
   {
    "sid": "DCOILBRENTEU",
@@ -13,7 +13,7 @@
    "prev": 91.8,
    "prev_date": "2026-11-24",
    "chg": 7.058823529411762,
-   "lag_days": 1,
+   "lag_days": 3,
    "why": null
   },
   {
@@ -22,12 +22,12 @@
    "short": "بازده ۱۰ ساله",
    "unit": "٪",
    "chg_unit": "pp",
-   "value": 5.06,
-   "date": "2026-12-01",
-   "prev": 4.91,
-   "prev_date": "2026-11-24",
-   "chg": 0.14999999999999947,
-   "lag_days": 1,
+   "value": 5.07,
+   "date": "2026-12-02",
+   "prev": 4.85,
+   "prev_date": "2026-11-25",
+   "chg": 0.22000000000000064,
+   "lag_days": 2,
    "why": null
   },
   {
@@ -41,7 +41,7 @@
    "prev": 123.5978,
    "prev_date": "2026-11-20",
    "chg": 0.31578231975002424,
-   "lag_days": 5,
+   "lag_days": 7,
    "why": null
   }
  ]
