@@ -115,14 +115,14 @@
   "mkt_BTC_2026-11-02T00:00:00+00:00": true,
   "stale_2026-11-03": true,
   "SOL": {
-    "last_px": 68.6
+    "last_px": 67.04
   },
   "re_SOL_2026-11-02T00:00:00+00:00": true,
   "stale_2026-11-04": true,
   "stale_2026-11-05": true,
   "_alert": {
     "orange": {
-      "day": "2026-12-03",
+      "day": "2026-12-04",
       "n": 4
     },
     "repeat": []
@@ -303,5 +303,9 @@
   "stale_2026-12-03": true,
   "shake_cross_AAVE_2026-12-03": true,
   "shake_cross_LINK_2026-12-03": true,
-  "shake_cross_SUI_2026-12-03": true
+  "shake_cross_SUI_2026-12-03": true,
+  "stale_2026-12-04": true,
+  "shake_cross_AAVE_2026-12-04": true,
+  "shake_cross_LINK_2026-12-04": true,
+  "shake_cross_SUI_2026-12-04": true
 }
