@@ -2645,55 +2645,105 @@
    "first_seen": "2026-11-05T07:25:28Z",
    "prices": {
     "BTC": {
-     "before": null,
+     "before": {
+      "close": 51983.5,
+      "candle_open": "2026-12-04T12:00:00Z",
+      "venue": "okx"
+     },
      "h24": null,
      "d7": null
     },
     "SOL": {
-     "before": null,
+     "before": {
+      "close": 66.09,
+      "candle_open": "2026-12-04T12:00:00Z",
+      "venue": "okx"
+     },
      "h24": null,
      "d7": null
     },
     "ETH": {
-     "before": null,
+     "before": {
+      "close": 1580.48,
+      "candle_open": "2026-12-04T12:00:00Z",
+      "venue": "okx"
+     },
      "h24": null,
      "d7": null
     },
     "BNB": {
-     "before": null,
+     "before": {
+      "close": 506.94,
+      "candle_open": "2026-12-04T12:00:00Z",
+      "venue": "okx"
+     },
      "h24": null,
      "d7": null
     },
     "AAVE": {
-     "before": null,
+     "before": {
+      "close": 89.54,
+      "candle_open": "2026-12-04T12:00:00Z",
+      "venue": "okx"
+     },
      "h24": null,
      "d7": null
     },
     "LINK": {
-     "before": null,
+     "before": {
+      "close": 8.53,
+      "candle_open": "2026-12-04T12:00:00Z",
+      "venue": "okx"
+     },
      "h24": null,
      "d7": null
     },
     "SUI": {
-     "before": null,
+     "before": {
+      "close": 0.6396,
+      "candle_open": "2026-12-04T12:00:00Z",
+      "venue": "okx"
+     },
      "h24": null,
      "d7": null
     },
     "ONDO": {
-     "before": null,
+     "before": {
+      "close": 0.2579,
+      "candle_open": "2026-12-04T12:00:00Z",
+      "venue": "okx"
+     },
      "h24": null,
      "d7": null
     },
     "TAO": {
-     "before": null,
+     "before": {
+      "close": 169.19,
+      "candle_open": "2026-12-04T12:00:00Z",
+      "venue": "okx"
+     },
      "h24": null,
      "d7": null
     },
     "TRX": {
-     "before": null,
+     "before": {
+      "close": 0.28375,
+      "candle_open": "2026-12-04T12:00:00Z",
+      "venue": "okx"
+     },
      "h24": null,
      "d7": null
     }
+   },
+   "reaction_30m": {
+    "p0": 52108.7,
+    "p30": 51883.4,
+    "chg30_pct": -0.432,
+    "lo": 51851.9,
+    "hi": 52750.5,
+    "venue": "okx",
+    "seen": "2026-12-04T18:21:58+00:00",
+    "calendar_id": "nfp:2026-12-04"
    }
   },
   {

@@ -1,107 +1,107 @@
 {
  "version": 1,
- "generated": "2026-12-04T01:29:10+00:00",
+ "generated": "2026-12-05T08:26:26+00:00",
  "min_rr": 2.0,
  "candidates": [],
  "rows": [
   {
    "symbol": "SOL",
-   "price": 69.08,
+   "price": 57.5,
    "trend": "نزولی",
-   "verdict": "روی سطح",
-   "rr": 1.282461606051416,
-   "rr_tactical": 0.583369978592934,
-   "support": 67.0620414389221,
-   "resistance": 73.10211432180641,
-   "dist_sup_atr": 0.4511272237959248
+   "verdict": "بدون حمایت شناسایی‌شده",
+   "rr": null,
+   "rr_tactical": null,
+   "support": null,
+   "resistance": 63.085874217119006,
+   "dist_sup_atr": null
   },
   {
    "symbol": "ETH",
-   "price": 1610.78,
+   "price": 1406.57,
    "trend": "نزولی",
-   "verdict": "نزدیک سطح",
-   "rr": 0.28682941016200236,
-   "rr_tactical": 2.46305374275444,
-   "support": 1540.0553965466781,
-   "resistance": 1638.330733944954,
-   "dist_sup_atr": 0.6980849835469933
+   "verdict": "بدون حمایت شناسایی‌شده",
+   "rr": null,
+   "rr_tactical": null,
+   "support": null,
+   "resistance": 1551.6751077297627,
+   "dist_sup_atr": null
   },
   {
    "symbol": "BNB",
-   "price": 521.69,
+   "price": 443.97,
    "trend": "نزولی",
-   "verdict": "روی سطح",
-   "rr": 1.9577405463236737,
-   "rr_tactical": 1.3596132579069111,
-   "support": 512.7640474777448,
-   "resistance": 552.4039354187688,
-   "dist_sup_atr": 0.3299793665504086
+   "verdict": "بدون حمایت شناسایی‌شده",
+   "rr": null,
+   "rr_tactical": null,
+   "support": null,
+   "resistance": 517.5819952305246,
+   "dist_sup_atr": null
   },
   {
    "symbol": "AAVE",
-   "price": 93.24,
+   "price": 77.75,
    "trend": "نزولی",
    "verdict": "روی سطح",
-   "rr": 0.07659714475552731,
-   "rr_tactical": 0.15453781846026873,
-   "support": 90.43043408929837,
-   "resistance": 93.59886772202843,
-   "dist_sup_atr": 0.37449575369670146
+   "rr": 1.4778705551477196,
+   "rr_tactical": 1.2398260571173016,
+   "support": 74.2604347826087,
+   "resistance": 86.08453229680192,
+   "dist_sup_atr": 0.40576532335966936
   },
   {
    "symbol": "LINK",
-   "price": 8.671,
+   "price": 7.575,
    "trend": "نزولی",
    "verdict": "نزدیک سطح",
-   "rr": 0.12619744034854227,
-   "rr_tactical": 0.11145723815319745,
-   "support": 8.34093618399741,
-   "resistance": 8.730552271088682,
-   "dist_sup_atr": 0.5817792002074423
+   "rr": 0.9783658192937483,
+   "rr_tactical": 0.8617600019614802,
+   "support": 7.15181827225999,
+   "resistance": 8.149659486748002,
+   "dist_sup_atr": 0.6443673922535129
   },
   {
    "symbol": "SUI",
-   "price": 0.6583,
+   "price": 0.566,
    "trend": "نزولی",
-   "verdict": "روی سطح",
-   "rr": 0.8951990796092472,
-   "rr_tactical": 1.34690703840305,
-   "support": 0.642443685831622,
-   "resistance": 0.6835970692324707,
-   "dist_sup_atr": 0.31962493349328075
+   "verdict": "بدون حمایت شناسایی‌شده",
+   "rr": null,
+   "rr_tactical": null,
+   "support": null,
+   "resistance": 0.5905920982381206,
+   "dist_sup_atr": null
   },
   {
    "symbol": "ONDO",
-   "price": 0.2687,
+   "price": 0.2245,
    "trend": "نزولی",
-   "verdict": "روی سطح",
-   "rr": 1.2669914982578798,
-   "rr_tactical": 5.25808730983448,
-   "support": 0.2642536690647482,
-   "resistance": 0.2814960812772134,
-   "dist_sup_atr": 0.19662725498699468
+   "verdict": "بدون حمایت شناسایی‌شده",
+   "rr": null,
+   "rr_tactical": null,
+   "support": null,
+   "resistance": 0.24678186661652243,
+   "dist_sup_atr": null
   },
   {
    "symbol": "TAO",
-   "price": 176.51,
+   "price": 146.99,
    "trend": "نزولی*",
-   "verdict": "روی سطح",
-   "rr": 1.5143919981474498,
-   "rr_tactical": 11.627735902297752,
-   "support": 172.02951867219917,
-   "resistance": 188.50587002096435,
-   "dist_sup_atr": 0.3255441069132687
+   "verdict": "بدون حمایت شناسایی‌شده",
+   "rr": null,
+   "rr_tactical": null,
+   "support": null,
+   "resistance": 172.0295781637717,
+   "dist_sup_atr": null
   },
   {
    "symbol": "TRX",
-   "price": 0.28273,
+   "price": 0.25807,
    "trend": "نزولی",
-   "verdict": "روی سطح",
-   "rr": 2.1428517528048836,
+   "verdict": "نزدیک سطح",
+   "rr": 0.19315130829511556,
    "rr_tactical": null,
-   "support": 0.2817922513661202,
-   "resistance": 0.2881044400199104,
-   "dist_sup_atr": 0.14929168112901536
+   "support": 0.25139826229508194,
+   "resistance": 0.25972373547810546,
+   "dist_sup_atr": 0.8824454275714124
   }
  ]
 }
