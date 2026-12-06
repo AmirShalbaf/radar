@@ -24773,7 +24773,11 @@
      "candle_open": "2026-11-30T06:00:00Z",
      "venue": "okx"
     },
-    "d7": null
+    "d7": {
+     "close": 0.00714,
+     "candle_open": "2026-12-06T06:00:00Z",
+     "venue": "okx"
+    }
    }
   },
   {
@@ -24846,7 +24850,11 @@
      "candle_open": "2026-11-30T06:00:00Z",
      "venue": "okx"
     },
-    "d7": null
+    "d7": {
+     "close": 0.7316,
+     "candle_open": "2026-12-06T06:00:00Z",
+     "venue": "okx"
+    }
    }
   },
   {
@@ -24917,7 +24925,11 @@
      "candle_open": "2026-11-30T06:00:00Z",
      "venue": "gate"
     },
-    "d7": null
+    "d7": {
+     "close": 0.80249,
+     "candle_open": "2026-12-06T06:00:00Z",
+     "venue": "gate"
+    }
    }
   },
   {
@@ -25031,7 +25043,11 @@
      "candle_open": "2026-11-30T06:00:00Z",
      "venue": "okx"
     },
-    "d7": null
+    "d7": {
+     "close": 3.155e-06,
+     "candle_open": "2026-12-06T06:00:00Z",
+     "venue": "okx"
+    }
    }
   },
   {
@@ -25118,7 +25134,11 @@
      "candle_open": "2026-11-30T06:00:00Z",
      "venue": "gate"
     },
-    "d7": null
+    "d7": {
+     "close": 0.01803,
+     "candle_open": "2026-12-06T06:00:00Z",
+     "venue": "gate"
+    }
    }
   },
   {
@@ -25197,7 +25217,11 @@
      "candle_open": "2026-11-30T06:00:00Z",
      "venue": "okx"
     },
-    "d7": null
+    "d7": {
+     "close": 0.043046,
+     "candle_open": "2026-12-06T06:00:00Z",
+     "venue": "okx"
+    }
    }
   },
   {
@@ -25302,7 +25326,11 @@
      "candle_open": "2026-11-30T06:00:00Z",
      "venue": "okx"
     },
-    "d7": null
+    "d7": {
+     "close": 0.06108,
+     "candle_open": "2026-12-06T06:00:00Z",
+     "venue": "okx"
+    }
    }
   },
   {
@@ -25390,7 +25418,11 @@
      "candle_open": "2026-11-30T06:00:00Z",
      "venue": "gate"
     },
-    "d7": null
+    "d7": {
+     "close": 0.0005081,
+     "candle_open": "2026-12-06T06:00:00Z",
+     "venue": "gate"
+    }
    }
   },
   {
@@ -25476,7 +25508,11 @@
      "candle_open": "2026-11-30T06:00:00Z",
      "venue": "okx"
     },
-    "d7": null
+    "d7": {
+     "close": 0.2234,
+     "candle_open": "2026-12-06T06:00:00Z",
+     "venue": "okx"
+    }
    }
   },
   {
@@ -25552,7 +25588,11 @@
      "candle_open": "2026-11-30T06:00:00Z",
      "venue": "okx"
     },
-    "d7": null
+    "d7": {
+     "close": 2.1087,
+     "candle_open": "2026-12-06T06:00:00Z",
+     "venue": "okx"
+    }
    }
   },
   {
@@ -27449,7 +27489,11 @@
    "lbank": "هست",
    "status": "آزمون‌نشده",
    "prices": {
-    "h24": null,
+    "h24": {
+     "close": 0.4614,
+     "candle_open": "2026-12-06T07:00:00Z",
+     "venue": "gate"
+    },
     "d7": null
    }
   },
@@ -27518,7 +27562,11 @@
    "lbank": "هست",
    "status": "آزمون‌نشده",
    "prices": {
-    "h24": null,
+    "h24": {
+     "close": 11.06,
+     "candle_open": "2026-12-06T07:00:00Z",
+     "venue": "okx"
+    },
     "d7": null
    }
   },
@@ -27603,7 +27651,11 @@
    "lbank": "هست",
    "status": "آزمون‌نشده",
    "prices": {
-    "h24": null,
+    "h24": {
+     "close": 0.2594,
+     "candle_open": "2026-12-06T07:00:00Z",
+     "venue": "gate"
+    },
     "d7": null
    }
   },
@@ -27683,7 +27735,11 @@
    "lbank": "هست",
    "status": "آزمون‌نشده",
    "prices": {
-    "h24": null,
+    "h24": {
+     "close": 23.49,
+     "candle_open": "2026-12-06T07:00:00Z",
+     "venue": "okx"
+    },
     "d7": null
    }
   },
@@ -27755,7 +27811,11 @@
    "lbank": "هست",
    "status": "آزمون‌نشده",
    "prices": {
-    "h24": null,
+    "h24": {
+     "close": 3.1059,
+     "candle_open": "2026-12-06T07:00:00Z",
+     "venue": "gate"
+    },
     "d7": null
    }
   },
@@ -27832,6 +27892,221 @@
     "rs30": 88.13574203578472
    },
    "labels": [],
+   "lbank": "هست",
+   "status": "آزمون‌نشده",
+   "prices": {
+    "h24": {
+     "close": 0.014027,
+     "candle_open": "2026-12-06T07:00:00Z",
+     "venue": "gate"
+    },
+    "d7": null
+   }
+  },
+  {
+   "id": "2026-12-06:EVAA",
+   "at": "2026-12-06T08:09:47Z",
+   "symbol": "EVAA",
+   "venue": "gate",
+   "price": 0.4489,
+   "signs": [
+    "بهره باز"
+   ],
+   "placements": [
+    {
+     "side": "short",
+     "section": "short",
+     "group": 1,
+     "setup": {
+      "name": "ج‌۱",
+      "side": "short",
+      "state": "trigger",
+      "level": 1.7735502894635276,
+      "fail_high": 19.8999,
+      "range_low": 1.0488,
+      "atr": 3.4897816889034585
+     },
+     "dist_atr": 0.05494724171658643,
+     "veto": {
+      "status": "unknown",
+      "why": "در DefiLlama نیست"
+     },
+     "card": {
+      "ok": false,
+      "why": "کارت ندارد — هندسه وارونه",
+      "tag": "فیوچرز",
+      "entry": 0.4489,
+      "stop": 20.772345422225865,
+      "target": 1.0488,
+      "target_25r": null,
+      "rr": null,
+      "rr_gross": null,
+      "grade": null,
+      "risk_pct": null
+     }
+    }
+   ],
+   "metrics": {
+    "z1h": -0.6802074462961412,
+    "z1h_ago": 5,
+    "z1h_rel": -0.13720897605831794,
+    "z1h_btc": -0.5429984702378232,
+    "z1h_gate": -0.6802074462961412,
+    "z1h_why": null,
+    "z4h": -0.580943405095385,
+    "z4h_rel": -0.836767967263714,
+    "z4h_btc": 0.25582456216832905,
+    "z4h_gate": -0.836767967263714,
+    "z4h_why": null,
+    "chg24_closed": -0.2942795962067911,
+    "abn_ratio": 9.072686476649903,
+    "abn_flag": true,
+    "ratio24": 1.2766056905922099,
+    "ratio7": 4.126158078102836,
+    "shift": -1.1731419751459602,
+    "shift_why": null,
+    "oi": 5561126.0,
+    "d4": 0.19918790876804082,
+    "d24": 0.5363414849767385,
+    "oi_why": null,
+    "oi_usd": 2496389.4614,
+    "funding_8h": -0.007628,
+    "vol_btc": 788.014367690921,
+    "rs7": -56.961009522329334,
+    "rs30": -24.09602026655849
+   },
+   "labels": [
+    "شمع غیرعادی",
+    "ازدحام شورت"
+   ],
+   "lbank": "هست",
+   "status": "آزمون‌نشده",
+   "prices": {
+    "h24": null,
+    "d7": null
+   }
+  },
+  {
+   "id": "2026-12-06:XPL",
+   "at": "2026-12-06T08:09:47Z",
+   "symbol": "XPL",
+   "venue": "okx",
+   "price": 0.02385,
+   "signs": [
+    "بهره باز"
+   ],
+   "placements": [
+    {
+     "side": "long",
+     "section": "afterpump",
+     "group": 3,
+     "setup": null,
+     "dist_atr": null,
+     "veto": null,
+     "card": null
+    }
+   ],
+   "metrics": {
+    "z1h": 1.6452471762424072,
+    "z1h_ago": 4,
+    "z1h_rel": 1.3887333611405137,
+    "z1h_btc": -0.02842039598877577,
+    "z1h_gate": 1.360312965151738,
+    "z1h_why": null,
+    "z4h": 0.768721480560616,
+    "z4h_rel": 0.6455881945131747,
+    "z4h_btc": 0.12313328604744125,
+    "z4h_gate": 0.6455881945131747,
+    "z4h_why": null,
+    "chg24_closed": -0.18735124107446444,
+    "abn_ratio": 18.08176346675822,
+    "abn_flag": true,
+    "ratio24": 8.105811551619288,
+    "ratio7": 5.3310031043915815,
+    "shift": 0.41904185975579566,
+    "shift_why": null,
+    "oi": 145105940.0,
+    "d4": 0.06761626424355893,
+    "d24": 0.1810816213641513,
+    "oi_why": null,
+    "oi_usd": 3460776.6689999998,
+    "funding_8h": -0.0002418177675868,
+    "vol_btc": 92.674566018234,
+    "rs7": -18.841126578324907,
+    "rs30": -13.430262314201883
+   },
+   "labels": [
+    "شمع غیرعادی"
+   ],
+   "lbank": "هست",
+   "status": "آزمون‌نشده",
+   "prices": {
+    "h24": null,
+    "d7": null
+   }
+  },
+  {
+   "id": "2026-12-06:WLFI",
+   "at": "2026-12-06T08:09:47Z",
+   "symbol": "WLFI",
+   "venue": "okx",
+   "price": 0.00712,
+   "signs": [
+    "بهره باز"
+   ],
+   "placements": [
+    {
+     "side": "short",
+     "section": "late",
+     "group": 1,
+     "setup": {
+      "name": "ج‌۲",
+      "side": "short",
+      "state": "trigger",
+      "level": 0.04828,
+      "h1": 0.049,
+      "h2": 0.04828,
+      "l2": 0.04355,
+      "atr": 0.003349992719112248
+     },
+     "dist_atr": 12.390772033357896,
+     "veto": null,
+     "card": null
+    }
+   ],
+   "metrics": {
+    "z1h": -0.23342880194529625,
+    "z1h_ago": 4,
+    "z1h_rel": -0.5745553098285472,
+    "z1h_btc": -0.02842039598877577,
+    "z1h_gate": -0.602975705817323,
+    "z1h_why": null,
+    "z4h": -0.25751791439481597,
+    "z4h_rel": -0.3806512004422572,
+    "z4h_btc": 0.12313328604744125,
+    "z4h_gate": -0.3806512004422572,
+    "z4h_why": null,
+    "chg24_closed": -0.07870967741935486,
+    "abn_ratio": 14.345047761932936,
+    "abn_flag": true,
+    "ratio24": 7.084486007151581,
+    "ratio7": 11.864943921211486,
+    "shift": -0.5156808395875744,
+    "shift_why": null,
+    "oi": 613989050.0,
+    "d4": -0.008455137802323986,
+    "d24": 0.1953160878981821,
+    "oi_why": null,
+    "oi_usd": 4371602.035999999,
+    "funding_8h": -0.006078606050767,
+    "vol_btc": 90.56837185319704,
+    "rs7": -30.229058461890535,
+    "rs30": -40.8351302949255
+   },
+   "labels": [
+    "شمع غیرعادی",
+    "ازدحام شورت"
+   ],
    "lbank": "هست",
    "status": "آزمون‌نشده",
    "prices": {
@@ -39845,7 +40120,224 @@
      "venue": "okx"
     }
    }
+  },
+  {
+   "at": "2026-12-06T08:09:47Z",
+   "prices": {
+    "AAVE": {
+     "price": 78.75,
+     "venue": "okx"
+    },
+    "ADA": {
+     "price": 0.1233,
+     "venue": "okx"
+    },
+    "AKE": {
+     "price": 0.0004666,
+     "venue": "gate"
+    },
+    "ALGO": {
+     "price": 0.11919,
+     "venue": "okx"
+    },
+    "ARB": {
+     "price": 0.10123,
+     "venue": "okx"
+    },
+    "ASTER": {
+     "price": 0.3863,
+     "venue": "gate"
+    },
+    "AVAX": {
+     "price": 5.453,
+     "venue": "okx"
+    },
+    "BCH": {
+     "price": 164.78,
+     "venue": "okx"
+    },
+    "BNB": {
+     "price": 439.39,
+     "venue": "okx"
+    },
+    "BTW": {
+     "price": 2.9617,
+     "venue": "gate"
+    },
+    "CKB": {
+     "price": 0.0015579,
+     "venue": "gate"
+    },
+    "COMP": {
+     "price": 11.06,
+     "venue": "okx"
+    },
+    "DOGE": {
+     "price": 0.04611,
+     "venue": "okx"
+    },
+    "ENA": {
+     "price": 0.08885,
+     "venue": "okx"
+    },
+    "ETH": {
+     "price": 1400.03,
+     "venue": "okx"
+    },
+    "EVAA": {
+     "price": 0.4489,
+     "venue": "gate"
+    },
+    "FIL": {
+     "price": 0.3968,
+     "venue": "okx"
+    },
+    "GRAM": {
+     "price": 0.7722,
+     "venue": "okx"
+    },
+    "GT": {
+     "price": 6.07,
+     "venue": "gate"
+    },
+    "HBAR": {
+     "price": 0.04848,
+     "venue": "okx"
+    },
+    "HYPE": {
+     "price": 60.309,
+     "venue": "okx"
+    },
+    "INJ": {
+     "price": 5.002,
+     "venue": "okx"
+    },
+    "LINK": {
+     "price": 7.371,
+     "venue": "okx"
+    },
+    "LIT": {
+     "price": 2.1373,
+     "venue": "okx"
+    },
+    "LTC": {
+     "price": 32.74,
+     "venue": "okx"
+    },
+    "MNT": {
+     "price": 0.2584,
+     "venue": "gate"
+    },
+    "NEAR": {
+     "price": 2.856,
+     "venue": "okx"
+    },
+    "OKB": {
+     "price": 71.93,
+     "venue": "okx"
+    },
+    "ONDO": {
+     "price": 0.224,
+     "venue": "okx"
+    },
+    "PEPE": {
+     "price": 3.146e-06,
+     "venue": "okx"
+    },
+    "PONS": {
+     "price": 0.08649,
+     "venue": "okx"
+    },
+    "PUMP": {
+     "price": 0.002214,
+     "venue": "okx"
+    },
+    "RITUAL": {
+     "price": 0.0568,
+     "venue": "gate"
+    },
+    "SHIB": {
+     "price": 3.061e-06,
+     "venue": "okx"
+    },
+    "SOL": {
+     "price": 59.14,
+     "venue": "okx"
+    },
+    "STRK": {
+     "price": 0.06513,
+     "venue": "okx"
+    },
+    "SUI": {
+     "price": 0.5709,
+     "venue": "okx"
+    },
+    "TAO": {
+     "price": 148.9,
+     "venue": "okx"
+    },
+    "TRUMP": {
+     "price": 0.738,
+     "venue": "okx"
+    },
+    "TRX": {
+     "price": 0.25922,
+     "venue": "okx"
+    },
+    "UNI": {
+     "price": 3.85,
+     "venue": "okx"
+    },
+    "VVV": {
+     "price": 23.4,
+     "venue": "okx"
+    },
+    "WLD": {
+     "price": 0.1932,
+     "venue": "okx"
+    },
+    "WLFI": {
+     "price": 0.00712,
+     "venue": "okx"
+    },
+    "WPAY": {
+     "price": 0.89518,
+     "venue": "gate"
+    },
+    "XCRCL": {
+     "price": 43.73,
+     "venue": "okx"
+    },
+    "XLM": {
+     "price": 0.11402,
+     "venue": "okx"
+    },
+    "XMSTR": {
+     "price": 58.76,
+     "venue": "okx"
+    },
+    "XNVDA": {
+     "price": 134.53,
+     "venue": "okx"
+    },
+    "XPL": {
+     "price": 0.02385,
+     "venue": "okx"
+    },
+    "XRP": {
+     "price": 0.7475,
+     "venue": "okx"
+    },
+    "ZEC": {
+     "price": 816.4,
+     "venue": "okx"
+    },
+    "ZRO": {
+     "price": 0.7067,
+     "venue": "okx"
+    }
+   }
   }
  ],
- "updated": "2026-12-05T08:26:27Z"
+ "updated": "2026-12-06T08:09:47Z"
 }
