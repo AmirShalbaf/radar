@@ -115,7 +115,7 @@
   "mkt_BTC_2026-11-02T00:00:00+00:00": true,
   "stale_2026-11-03": true,
   "SOL": {
-    "last_px": 62.78
+    "last_px": 59.67
   },
   "re_SOL_2026-11-02T00:00:00+00:00": true,
   "stale_2026-11-04": true,
@@ -160,7 +160,7 @@
   "mkt_BTC_2026-11-09T00:00:00+00:00": true,
   "mkt_side_BTC": {
     "side": "below",
-    "closed_at": "2026-11-30T00:00:00+00:00"
+    "closed_at": "2026-12-07T00:00:00+00:00"
   },
   "shake_cross_LINK_2026-11-09": true,
   "shake_cross_ONDO_2026-11-09": true,
@@ -347,5 +347,6 @@
   "weekly_digest_2026-12-07T00:00:00+00:00": {
     "sent": "2026-12-07T00:38:42.215277+00:00"
   },
-  "shake_cross_ONDO_2026-12-07": true
+  "shake_cross_ONDO_2026-12-07": true,
+  "mkt_BTC_2026-12-07T00:00:00+00:00": true
 }
