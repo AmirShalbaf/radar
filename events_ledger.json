@@ -2532,7 +2532,11 @@
       "candle_open": "2026-12-01T12:00:00Z",
       "venue": "okx"
      },
-     "d7": null
+     "d7": {
+      "close": 0.5847,
+      "candle_open": "2026-12-07T12:00:00Z",
+      "venue": "okx"
+     }
     },
     "BTC": {
      "before": {
@@ -2545,7 +2549,11 @@
       "candle_open": "2026-12-01T12:00:00Z",
       "venue": "okx"
      },
-     "d7": null
+     "d7": {
+      "close": 46884.2,
+      "candle_open": "2026-12-07T12:00:00Z",
+      "venue": "okx"
+     }
     }
    }
   },
