@@ -26244,7 +26244,11 @@
      "candle_open": "2026-12-02T15:00:00Z",
      "venue": "okx"
     },
-    "d7": null
+    "d7": {
+     "close": 0.7486,
+     "candle_open": "2026-12-08T15:00:00Z",
+     "venue": "okx"
+    }
    }
   },
   {
@@ -26329,7 +26333,11 @@
      "candle_open": "2026-12-02T15:00:00Z",
      "venue": "okx"
     },
-    "d7": null
+    "d7": {
+     "close": 0.09019,
+     "candle_open": "2026-12-08T15:00:00Z",
+     "venue": "okx"
+    }
    }
   },
   {
@@ -26442,7 +26450,11 @@
      "candle_open": "2026-12-02T15:00:00Z",
      "venue": "gate"
     },
-    "d7": null
+    "d7": {
+     "close": 0.2016,
+     "candle_open": "2026-12-08T15:00:00Z",
+     "venue": "gate"
+    }
    }
   },
   {
@@ -28523,7 +28535,11 @@
    "lbank": "هست",
    "status": "آزمون‌نشده",
    "prices": {
-    "h24": null,
+    "h24": {
+     "close": 0.0323,
+     "candle_open": "2026-12-09T10:00:00Z",
+     "venue": "okx"
+    },
     "d7": null
    }
   },
@@ -28605,7 +28621,11 @@
    "lbank": "هست",
    "status": "آزمون‌نشده",
    "prices": {
-    "h24": null,
+    "h24": {
+     "close": 88.8,
+     "candle_open": "2026-12-09T10:00:00Z",
+     "venue": "okx"
+    },
     "d7": null
    }
   },
@@ -28687,7 +28707,11 @@
    "lbank": "هست",
    "status": "آزمون‌نشده",
    "prices": {
-    "h24": null,
+    "h24": {
+     "close": 0.017365,
+     "candle_open": "2026-12-09T10:00:00Z",
+     "venue": "gate"
+    },
     "d7": null
    }
   },
@@ -28751,6 +28775,614 @@
    },
    "labels": [
     "شمع غیرعادی"
+   ],
+   "lbank": "در LBank نیست",
+   "status": "آزمون‌نشده",
+   "prices": {
+    "h24": {
+     "close": 0.004216,
+     "candle_open": "2026-12-09T10:00:00Z",
+     "venue": "gate"
+    },
+    "d7": null
+   }
+  },
+  {
+   "id": "2026-12-09:ENA",
+   "at": "2026-12-09T11:59:30Z",
+   "symbol": "ENA",
+   "venue": "okx",
+   "price": 0.10166,
+   "signs": [
+    "بهره باز"
+   ],
+   "placements": [
+    {
+     "side": "short",
+     "section": "short",
+     "group": 2,
+     "setup": {
+      "name": "ج‌۲",
+      "side": "short",
+      "state": "pre",
+      "level": 0.11113,
+      "h1": 0.10851,
+      "h2": 0.11113,
+      "l2": 0.07755,
+      "atr": 0.012509254814778908
+     },
+     "dist_atr": 0.1347352461237275,
+     "veto": {
+      "status": "pass",
+      "why": "بی پله؛ جمع بی‌پاداش 1.94٪"
+     },
+     "card": {
+      "ok": false,
+      "why": "کارت ندارد — ماشه عددی ندارد، چشمی",
+      "tag": "فیوچرز",
+      "entry": null,
+      "stop": null,
+      "target": null,
+      "target_25r": null,
+      "rr": null,
+      "rr_gross": null,
+      "grade": null,
+      "risk_pct": null
+     }
+    }
+   ],
+   "metrics": {
+    "z1h": 1.3032598278888223,
+    "z1h_ago": 5,
+    "z1h_rel": 3.05464585347074,
+    "z1h_btc": -1.751386025581918,
+    "z1h_gate": 1.3032598278888223,
+    "z1h_why": null,
+    "z4h": 1.6461793054616873,
+    "z4h_rel": 1.7320658849375503,
+    "z4h_btc": -0.08588657947586294,
+    "z4h_gate": 1.6461793054616873,
+    "z4h_why": null,
+    "chg24_closed": 0.13591160220994492,
+    "abn_ratio": 8.638757679498339,
+    "abn_flag": true,
+    "ratio24": 9.930097187139081,
+    "ratio7": 10.927680418962163,
+    "shift": -0.095728792928692,
+    "shift_why": null,
+    "oi": 103241830.0,
+    "d4": -0.008535528063593922,
+    "d24": 0.2675043620332944,
+    "oi_why": null,
+    "oi_usd": 10495564.4378,
+    "funding_8h": 1.48463499174e-05,
+    "vol_btc": 305.57289269212913,
+    "rs7": 24.931401019612654,
+    "rs30": 10.587968573010286
+   },
+   "labels": [
+    "شمع غیرعادی"
+   ],
+   "lbank": "هست",
+   "status": "آزمون‌نشده",
+   "prices": {
+    "h24": null,
+    "d7": null
+   }
+  },
+  {
+   "id": "2026-12-09:ZETA",
+   "at": "2026-12-09T11:59:30Z",
+   "symbol": "ZETA",
+   "venue": "okx",
+   "price": 0.03319,
+   "signs": [
+    "نسبت قرارداد"
+   ],
+   "placements": [
+    {
+     "side": "long",
+     "section": "afterpump",
+     "group": 3,
+     "setup": null,
+     "dist_atr": 0.251954368560716,
+     "veto": null,
+     "card": null
+    }
+   ],
+   "metrics": {
+    "z1h": 1.3978543548333546,
+    "z1h_ago": 0,
+    "z1h_rel": 2.6296581992043544,
+    "z1h_btc": -1.3553571848762638,
+    "z1h_gate": 1.3978543548333546,
+    "z1h_why": null,
+    "z4h": 1.271690605409855,
+    "z4h_rel": 1.3575771848857179,
+    "z4h_btc": -0.08588657947586294,
+    "z4h_gate": 1.271690605409855,
+    "z4h_why": null,
+    "chg24_closed": -0.6229718687988794,
+    "abn_ratio": 35.93311539239796,
+    "abn_flag": true,
+    "ratio24": 9.53554593951652,
+    "ratio7": 3.7573064277515824,
+    "shift": 0.9313241687020867,
+    "shift_why": null,
+    "oi": 49135870.0,
+    "d4": 0.290265971009378,
+    "d24": 0.23380668385704206,
+    "oi_why": null,
+    "oi_usd": 1630819.5252999999,
+    "funding_8h": -0.0241652826418216,
+    "vol_btc": 287.3017284914321,
+    "rs7": 452.5279945172555,
+    "rs30": 379.340974179048
+   },
+   "labels": [
+    "لانگ الف‌۱ باطل شد",
+    "شورت ج‌۲ باطل شد",
+    "شمع غیرعادی",
+    "ازدحام شورت"
+   ],
+   "lbank": "هست",
+   "status": "آزمون‌نشده",
+   "prices": {
+    "h24": null,
+    "d7": null
+   }
+  },
+  {
+   "id": "2026-12-09:TRUST",
+   "at": "2026-12-09T11:59:30Z",
+   "symbol": "TRUST",
+   "venue": "gate",
+   "price": 0.08048,
+   "signs": [
+    "حجم ساعتی",
+    "حجم چهارساعته",
+    "نسبت قرارداد"
+   ],
+   "placements": [
+    {
+     "side": "long",
+     "section": "afterpump",
+     "group": 2,
+     "setup": {
+      "name": "الف‌۱",
+      "side": "long",
+      "state": "pre",
+      "level": 0.06725554470909799,
+      "range_low": 0.03616,
+      "retest_low": null,
+      "atr": 0.005676312535447373
+     },
+     "dist_atr": 0.4425927508793928,
+     "veto": null,
+     "card": null
+    }
+   ],
+   "metrics": {
+    "z1h": 2.704449956787873,
+    "z1h_ago": 1,
+    "z1h_rel": 3.85530986608519,
+    "z1h_btc": -1.628575844067897,
+    "z1h_gate": 2.704449956787873,
+    "z1h_why": null,
+    "z4h": 2.536886626568567,
+    "z4h_rel": 3.111634942597717,
+    "z4h_btc": -0.5747483160291502,
+    "z4h_gate": 2.536886626568567,
+    "z4h_why": null,
+    "chg24_closed": 0.6485047111839408,
+    "abn_ratio": 13.343783439847154,
+    "abn_flag": true,
+    "ratio24": 1.3815542492888124,
+    "ratio7": 0.2214530460206263,
+    "shift": 1.8307538268226242,
+    "shift_why": null,
+    "oi": 11140060.0,
+    "d4": -0.004010757341134319,
+    "d24": 1.1064289225882087,
+    "oi_why": null,
+    "oi_usd": 896552.0288,
+    "funding_8h": 0.0002026,
+    "vol_btc": 129.59035602276165,
+    "rs7": 45.09238038649804,
+    "rs30": 53.049979691742024
+   },
+   "labels": [
+    "شورت ج‌۲ باطل شد",
+    "شمع غیرعادی"
+   ],
+   "lbank": "در LBank نیست",
+   "status": "آزمون‌نشده",
+   "prices": {
+    "h24": null,
+    "d7": null
+   }
+  },
+  {
+   "id": "2026-12-09:ONDO",
+   "at": "2026-12-09T11:59:30Z",
+   "symbol": "ONDO",
+   "venue": "okx",
+   "price": 0.231,
+   "signs": [
+    "حجم ساعتی"
+   ],
+   "placements": [
+    {
+     "side": "short",
+     "section": "short",
+     "group": 1,
+     "setup": {
+      "name": "ر۵۸",
+      "side": "short",
+      "state": "trigger",
+      "level": 0.28149485294117654
+     },
+     "dist_atr": 0.683727974865255,
+     "veto": {
+      "status": "pass",
+      "why": "بی پله؛ جمع بی‌پاداش 0.00٪"
+     },
+     "card": {
+      "ok": false,
+      "why": "کارت ندارد — ر۵۸ روش است، ستاپ کتابخانه نیست",
+      "tag": "فیوچرز",
+      "entry": null,
+      "stop": null,
+      "target": null,
+      "target_25r": null,
+      "rr": null,
+      "rr_gross": null,
+      "grade": null,
+      "risk_pct": null
+     }
+    }
+   ],
+   "metrics": {
+    "z1h": 3.431139993735692,
+    "z1h_ago": 2,
+    "z1h_rel": 4.048660614061783,
+    "z1h_btc": -0.6175206203260907,
+    "z1h_gate": 3.431139993735692,
+    "z1h_why": null,
+    "z4h": 0.04972834534660564,
+    "z4h_rel": 0.13561492482246856,
+    "z4h_btc": -0.08588657947586294,
+    "z4h_gate": 0.04972834534660564,
+    "z4h_why": null,
+    "chg24_closed": 0.00876808417360797,
+    "abn_ratio": 7.876241444600283,
+    "abn_flag": true,
+    "ratio24": 3.9794041028149425,
+    "ratio7": 4.924722732831877,
+    "shift": -0.21313588996117488,
+    "shift_why": null,
+    "oi": 25226020.0,
+    "d4": 0.02952337341884248,
+    "d24": 0.0486770159662675,
+    "oi_why": null,
+    "oi_usd": 5827210.62,
+    "funding_8h": -0.0001009390606086,
+    "vol_btc": 83.30883739688828,
+    "rs7": 0.9005637836038574,
+    "rs30": 0.7859755482299349
+   },
+   "labels": [
+    "شمع غیرعادی"
+   ],
+   "lbank": "هست",
+   "status": "آزمون‌نشده",
+   "prices": {
+    "h24": null,
+    "d7": null
+   }
+  },
+  {
+   "id": "2026-12-09:FET",
+   "at": "2026-12-09T11:59:30Z",
+   "symbol": "FET",
+   "venue": "gate",
+   "price": 0.08158,
+   "signs": [
+    "حجم ساعتی"
+   ],
+   "placements": [
+    {
+     "side": "short",
+     "section": "short",
+     "group": 1,
+     "setup": {
+      "name": "ر۵۸",
+      "side": "short",
+      "state": "trigger",
+      "level": 0.11894425574425577
+     },
+     "dist_atr": 1.9428753717732745,
+     "veto": {
+      "status": "unknown",
+      "why": "در DefiLlama نیست"
+     },
+     "card": {
+      "ok": false,
+      "why": "کارت ندارد — ر۵۸ روش است، ستاپ کتابخانه نیست",
+      "tag": "فیوچرز",
+      "entry": null,
+      "stop": null,
+      "target": null,
+      "target_25r": null,
+      "rr": null,
+      "rr_gross": null,
+      "grade": null,
+      "risk_pct": null
+     }
+    }
+   ],
+   "metrics": {
+    "z1h": 2.442057815433027,
+    "z1h_ago": 3,
+    "z1h_rel": 3.517575700394154,
+    "z1h_btc": -1.628575844067897,
+    "z1h_gate": 2.442057815433027,
+    "z1h_why": null,
+    "z4h": 2.5436504612979927,
+    "z4h_rel": null,
+    "z4h_btc": null,
+    "z4h_gate": null,
+    "z4h_why": "بیت‌کوین داده ندارد",
+    "chg24_closed": -0.09998896369054189,
+    "abn_ratio": 7.702606102574958,
+    "abn_flag": true,
+    "ratio24": 3.217363084547038,
+    "ratio7": 6.300005066123628,
+    "shift": -0.6719883313263808,
+    "shift_why": null,
+    "oi": 14884990.0,
+    "d4": 0.008292047635582334,
+    "d24": 0.36567559930124327,
+    "oi_why": null,
+    "oi_usd": 1214317.4842,
+    "funding_8h": -0.0050693,
+    "vol_btc": 81.33914089119477,
+    "rs7": -5.323426395452891,
+    "rs30": 1.1452434939157001
+   },
+   "labels": [
+    "شمع غیرعادی",
+    "ازدحام شورت"
+   ],
+   "lbank": "هست",
+   "status": "آزمون‌نشده",
+   "prices": {
+    "h24": null,
+    "d7": null
+   }
+  },
+  {
+   "id": "2026-12-09:INJ",
+   "at": "2026-12-09T11:59:30Z",
+   "symbol": "INJ",
+   "venue": "gate",
+   "price": 5.113,
+   "signs": [
+    "بهره باز"
+   ],
+   "placements": [
+    {
+     "side": "short",
+     "section": "short",
+     "group": 1,
+     "setup": {
+      "name": "ج‌۱",
+      "side": "short",
+      "state": "trigger",
+      "level": 6.298104993983153,
+      "fail_high": 6.471,
+      "range_low": 5.557,
+      "atr": 0.6263325553013631
+     },
+     "dist_atr": 0.9607005343224271,
+     "veto": {
+      "status": "pass",
+      "why": "بی پله؛ جمع بی‌پاداش 0.00٪؛ پوشش تا 2024-07-02، باقی‌مانده قفل 0.00٪ — زیر آستانه"
+     },
+     "card": {
+      "ok": false,
+      "why": "کارت ندارد — هندسه وارونه",
+      "tag": "فیوچرز",
+      "entry": 5.113,
+      "stop": 6.627583138825341,
+      "target": 5.557,
+      "target_25r": null,
+      "rr": null,
+      "rr_gross": null,
+      "grade": null,
+      "risk_pct": null
+     }
+    }
+   ],
+   "metrics": {
+    "z1h": 0.9163477470582394,
+    "z1h_ago": 4,
+    "z1h_rel": 0.8839882827165468,
+    "z1h_btc": 0.032359464341692575,
+    "z1h_gate": 0.8839882827165468,
+    "z1h_why": null,
+    "z4h": 0.004185794489804181,
+    "z4h_rel": null,
+    "z4h_btc": null,
+    "z4h_gate": null,
+    "z4h_why": "بیت‌کوین داده ندارد",
+    "chg24_closed": 0.007690790771051281,
+    "abn_ratio": 7.298559157930151,
+    "abn_flag": true,
+    "ratio24": 5.749999290743576,
+    "ratio7": 9.005646828963272,
+    "shift": -0.44865207456722583,
+    "shift_why": null,
+    "oi": 4854950.4,
+    "d4": 0.045428611591159074,
+    "d24": 0.1872022060520886,
+    "oi_why": null,
+    "oi_usd": 24823361.395200003,
+    "funding_8h": -0.0001794,
+    "vol_btc": 81.06877426451672,
+    "rs7": 4.269380136021184,
+    "rs30": -0.2170063835248115
+   },
+   "labels": [
+    "شمع غیرعادی"
+   ],
+   "lbank": "هست",
+   "status": "آزمون‌نشده",
+   "prices": {
+    "h24": null,
+    "d7": null
+   }
+  },
+  {
+   "id": "2026-12-09:RUNE",
+   "at": "2026-12-09T11:59:30Z",
+   "symbol": "RUNE",
+   "venue": "gate",
+   "price": 0.4602,
+   "signs": [
+    "حجم ساعتی"
+   ],
+   "placements": [
+    {
+     "side": "short",
+     "section": "short",
+     "group": 1,
+     "setup": {
+      "name": "ر۵۸",
+      "side": "short",
+      "state": "trigger",
+      "level": 0.5553473459539716
+     },
+     "dist_atr": 0.1579799805407235,
+     "veto": {
+      "status": "pass",
+      "why": "بی پله؛ جمع بی‌پاداش 0.00٪؛ پوشش تا 2026-12-10، باقی‌مانده قفل 0.00٪ — زیر آستانه"
+     },
+     "card": {
+      "ok": false,
+      "why": "کارت ندارد — ر۵۸ روش است، ستاپ کتابخانه نیست",
+      "tag": "فیوچرز",
+      "entry": null,
+      "stop": null,
+      "target": null,
+      "target_25r": null,
+      "rr": null,
+      "rr_gross": null,
+      "grade": null,
+      "risk_pct": null
+     }
+    }
+   ],
+   "metrics": {
+    "z1h": 2.4437767533759454,
+    "z1h_ago": 4,
+    "z1h_rel": 3.8317568358234877,
+    "z1h_btc": -1.628575844067897,
+    "z1h_gate": 2.4114172890342527,
+    "z1h_why": null,
+    "z4h": 2.3429387553463896,
+    "z4h_rel": null,
+    "z4h_btc": null,
+    "z4h_gate": null,
+    "z4h_why": "بیت‌کوین داده ندارد",
+    "chg24_closed": -0.03935040599625239,
+    "abn_ratio": 9.456398421519948,
+    "abn_flag": true,
+    "ratio24": 0.15133519725868608,
+    "ratio7": 1.7410633463210918,
+    "shift": -2.4427540981422595,
+    "shift_why": null,
+    "oi": 2694804.6,
+    "d4": 0.05196005494167033,
+    "d24": 0.3465220785172731,
+    "oi_why": null,
+    "oi_usd": 1240149.0769200001,
+    "funding_8h": -0.0005894,
+    "vol_btc": 75.62272289177926,
+    "rs7": 1.8016620080603687,
+    "rs30": 16.743486880764202
+   },
+   "labels": [
+    "شمع غیرعادی"
+   ],
+   "lbank": "در LBank نیست",
+   "status": "آزمون‌نشده",
+   "prices": {
+    "h24": null,
+    "d7": null
+   }
+  },
+  {
+   "id": "2026-12-09:EDEN",
+   "at": "2026-12-09T11:59:30Z",
+   "symbol": "EDEN",
+   "venue": "gate",
+   "price": 0.13068,
+   "signs": [
+    "بهره باز"
+   ],
+   "placements": [
+    {
+     "side": "long",
+     "section": "afterpump",
+     "group": 2,
+     "setup": {
+      "name": "الف‌۱",
+      "side": "long",
+      "state": "pre",
+      "level": 0.07709332034294623,
+      "range_low": 0.02999,
+      "retest_low": null,
+      "atr": 0.003332735088601934
+     },
+     "dist_atr": 6.8167548265595475,
+     "veto": null,
+     "card": null
+    }
+   ],
+   "metrics": {
+    "z1h": 2.030392932455663,
+    "z1h_ago": 0,
+    "z1h_rel": 3.4752069499405307,
+    "z1h_btc": -1.628575844067897,
+    "z1h_gate": 1.846631105872634,
+    "z1h_why": null,
+    "z4h": 2.8998853349517604,
+    "z4h_rel": null,
+    "z4h_btc": null,
+    "z4h_gate": null,
+    "z4h_why": "بیت‌کوین داده ندارد",
+    "chg24_closed": 0.8861870503597122,
+    "abn_ratio": 40.16936871070147,
+    "abn_flag": true,
+    "ratio24": 10.472495125576708,
+    "ratio7": 6.497125524631245,
+    "shift": 0.47739245627852506,
+    "shift_why": null,
+    "oi": 16615620.0,
+    "d4": 0.039697895026656216,
+    "d24": 1.354601185263283,
+    "oi_why": null,
+    "oi_usd": 2171329.2216,
+    "funding_8h": -0.0011499,
+    "vol_btc": 68.70443451580041,
+    "rs7": 123.72052154709698,
+    "rs30": 131.6414092564304
+   },
+   "labels": [
+    "شورت ج‌۲ باطل شد",
+    "شمع غیرعادی",
+    "ازدحام شورت"
    ],
    "lbank": "در LBank نیست",
    "status": "آزمون‌نشده",
@@ -41404,7 +42036,184 @@
      "venue": "okx"
     }
    }
+  },
+  {
+   "at": "2026-12-09T11:59:30Z",
+   "prices": {
+    "AAVE": {
+     "price": 88.73,
+     "venue": "okx"
+    },
+    "ADA": {
+     "price": 0.1285,
+     "venue": "okx"
+    },
+    "AKE": {
+     "price": 0.0005393,
+     "venue": "gate"
+    },
+    "ALGO": {
+     "price": 0.09531,
+     "venue": "okx"
+    },
+    "BNB": {
+     "price": 450.0,
+     "venue": "okx"
+    },
+    "BSV": {
+     "price": 14.92,
+     "venue": "gate"
+    },
+    "BTW": {
+     "price": 1.9265,
+     "venue": "gate"
+    },
+    "DGAI": {
+     "price": 0.7467,
+     "venue": "gate"
+    },
+    "DOGE": {
+     "price": 0.04867,
+     "venue": "okx"
+    },
+    "EDEN": {
+     "price": 0.13068,
+     "venue": "gate"
+    },
+    "ENA": {
+     "price": 0.10166,
+     "venue": "okx"
+    },
+    "ETH": {
+     "price": 1442.54,
+     "venue": "okx"
+    },
+    "EVAA": {
+     "price": 0.4291,
+     "venue": "gate"
+    },
+    "FET": {
+     "price": 0.08158,
+     "venue": "gate"
+    },
+    "GRAM": {
+     "price": 0.759,
+     "venue": "okx"
+    },
+    "GT": {
+     "price": 6.3,
+     "venue": "gate"
+    },
+    "HYPE": {
+     "price": 61.478,
+     "venue": "okx"
+    },
+    "INJ": {
+     "price": 5.113,
+     "venue": "gate"
+    },
+    "LINK": {
+     "price": 7.297,
+     "venue": "okx"
+    },
+    "LIT": {
+     "price": 1.7592,
+     "venue": "okx"
+    },
+    "LTC": {
+     "price": 35.53,
+     "venue": "okx"
+    },
+    "NEAR": {
+     "price": 2.793,
+     "venue": "okx"
+    },
+    "OKB": {
+     "price": 81.02,
+     "venue": "okx"
+    },
+    "ONDO": {
+     "price": 0.231,
+     "venue": "okx"
+    },
+    "PEPE": {
+     "price": 3.6346e-06,
+     "venue": "okx"
+    },
+    "PONS": {
+     "price": 0.12326,
+     "venue": "okx"
+    },
+    "PUMP": {
+     "price": 0.002391,
+     "venue": "okx"
+    },
+    "RUNE": {
+     "price": 0.4602,
+     "venue": "gate"
+    },
+    "SOL": {
+     "price": 60.76,
+     "venue": "okx"
+    },
+    "STRK": {
+     "price": 0.04252,
+     "venue": "okx"
+    },
+    "SUI": {
+     "price": 0.5874,
+     "venue": "okx"
+    },
+    "TRUST": {
+     "price": 0.08048,
+     "venue": "gate"
+    },
+    "TRX": {
+     "price": 0.26992,
+     "venue": "okx"
+    },
+    "UNI": {
+     "price": 3.826,
+     "venue": "okx"
+    },
+    "WPAY": {
+     "price": 0.85581,
+     "venue": "gate"
+    },
+    "XCRCL": {
+     "price": 47.1,
+     "venue": "okx"
+    },
+    "XMSTR": {
+     "price": 65.53,
+     "venue": "okx"
+    },
+    "XNVDA": {
+     "price": 128.54,
+     "venue": "okx"
+    },
+    "XRP": {
+     "price": 0.7963,
+     "venue": "okx"
+    },
+    "XSKHY": {
+     "price": 126.51,
+     "venue": "okx"
+    },
+    "XSOXL": {
+     "price": 30.89,
+     "venue": "okx"
+    },
+    "ZEC": {
+     "price": 766.18,
+     "venue": "okx"
+    },
+    "ZETA": {
+     "price": 0.03319,
+     "venue": "okx"
+    }
+   }
   }
  ],
- "updated": "2026-12-08T11:17:24Z"
+ "updated": "2026-12-09T11:59:30Z"
 }

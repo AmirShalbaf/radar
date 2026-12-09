@@ -2583,7 +2583,11 @@
       "candle_open": "2026-12-02T15:00:00Z",
       "venue": "okx"
      },
-     "d7": null
+     "d7": {
+      "close": 0.5844,
+      "candle_open": "2026-12-08T15:00:00Z",
+      "venue": "okx"
+     }
     },
     "BTC": {
      "before": {
@@ -2596,7 +2600,11 @@
       "candle_open": "2026-12-02T15:00:00Z",
       "venue": "okx"
      },
-     "d7": null
+     "d7": {
+      "close": 46379.3,
+      "candle_open": "2026-12-08T15:00:00Z",
+      "venue": "okx"
+     }
     }
    }
   },
@@ -2626,7 +2634,11 @@
       "candle_open": "2026-12-02T18:00:00Z",
       "venue": "okx"
      },
-     "d7": null
+     "d7": {
+      "close": 0.06498,
+      "candle_open": "2026-12-08T18:00:00Z",
+      "venue": "okx"
+     }
     },
     "BTC": {
      "before": {
@@ -2639,7 +2651,11 @@
       "candle_open": "2026-12-02T18:00:00Z",
       "venue": "okx"
      },
-     "d7": null
+     "d7": {
+      "close": 47630.8,
+      "candle_open": "2026-12-08T18:00:00Z",
+      "venue": "okx"
+     }
     }
    }
   },
