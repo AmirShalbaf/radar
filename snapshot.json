@@ -1,129 +1,129 @@
 {
   "version": "7.0-p1",
-  "generated_utc": "2026-12-09 06:08 UTC",
+  "generated_utc": "2026-12-09 13:01 UTC",
   "stale_after_hours": 5.0,
   "symbols": {
     "AAVE": {
-      "price": 87.82,
-      "chg24_pct": 1.5612351104429216,
-      "funding_8h_pct": 0.00014083561347,
-      "oi_usd": 11553659.795800002,
-      "oi_chg_pct_vs_prev": -1.3910791317066908,
+      "price": 90.46,
+      "chg24_pct": -3.9498832023784383,
+      "funding_8h_pct": -0.01002789365935,
+      "oi_usd": 11842778.053400004,
+      "oi_chg_pct_vs_prev": 2.5023954548592693,
       "source": "okx"
     },
     "BNB": {
-      "price": 446.11,
-      "chg24_pct": -1.4230471771075015,
-      "funding_8h_pct": 0.00057993484353,
-      "oi_usd": 26212464.4635,
-      "oi_chg_pct_vs_prev": -2.446088061490815,
+      "price": 457.17,
+      "chg24_pct": 2.2866092404072105,
+      "funding_8h_pct": -0.0032218580768799995,
+      "oi_usd": 26302667.9139,
+      "oi_chg_pct_vs_prev": 0.34412426395695805,
       "source": "okx"
     },
     "BTC": {
-      "price": 47517.0,
-      "chg24_pct": -0.10259472141749516,
-      "funding_8h_pct": 0.0031621010333799998,
-      "oi_usd": 1473227379.1890044,
-      "oi_chg_pct_vs_prev": 0.6197960512554892,
+      "price": 49635.5,
+      "chg24_pct": 4.323600625493918,
+      "funding_8h_pct": -0.00093520663432,
+      "oi_usd": 1598344968.7937055,
+      "oi_chg_pct_vs_prev": 8.492754843694048,
       "source": "okx"
     },
     "ETH": {
-      "price": 1419.76,
-      "chg24_pct": -2.1583923698210947,
-      "funding_8h_pct": -0.0040823681894800005,
-      "oi_usd": 957742970.0654429,
-      "oi_chg_pct_vs_prev": 1.71165552959721,
+      "price": 1473.62,
+      "chg24_pct": 1.729993925001377,
+      "funding_8h_pct": -0.00165488559745,
+      "oi_usd": 985234113.6506217,
+      "oi_chg_pct_vs_prev": 2.8704093315663024,
       "source": "okx"
     },
     "LINK": {
-      "price": 7.187,
-      "chg24_pct": -3.51725063766948,
-      "funding_8h_pct": -0.00492702691775,
-      "oi_usd": 14231986.317400001,
-      "oi_chg_pct_vs_prev": -0.984170790560472,
+      "price": 7.465,
+      "chg24_pct": -0.5329780146568959,
+      "funding_8h_pct": 0.0037887700638399996,
+      "oi_usd": 14896997.981499998,
+      "oi_chg_pct_vs_prev": 4.6726553080433675,
       "source": "okx"
     },
     "ONDO": {
-      "price": 0.2252,
-      "chg24_pct": -0.13303769401330143,
-      "funding_8h_pct": -0.01801819217491,
-      "oi_usd": 5490292.676,
-      "oi_chg_pct_vs_prev": 0.9593532134957012,
+      "price": 0.2364,
+      "chg24_pct": 3.7752414398595247,
+      "funding_8h_pct": -0.006605728875990001,
+      "oi_usd": 5927415.5879999995,
+      "oi_chg_pct_vs_prev": 7.96174152811229,
       "source": "okx"
     },
     "SOL": {
-      "price": 59.64,
-      "chg24_pct": -0.434056761268778,
-      "funding_8h_pct": 0.004907714563220001,
-      "oi_usd": 154276218.22200012,
-      "oi_chg_pct_vs_prev": 0.17121861820467854,
+      "price": 61.82,
+      "chg24_pct": 3.153679292507927,
+      "funding_8h_pct": -0.0019543313592200002,
+      "oi_usd": 154393908.20920008,
+      "oi_chg_pct_vs_prev": 0.07628524250614492,
       "source": "okx"
     },
     "SUI": {
-      "price": 0.5852,
-      "chg24_pct": -2.2058823529411744,
-      "funding_8h_pct": -0.00607349433976,
-      "oi_usd": 15223518.032800002,
-      "oi_chg_pct_vs_prev": 0.49927919652177666,
+      "price": 0.5993,
+      "chg24_pct": 0.5199597450520133,
+      "funding_8h_pct": -0.00307697184809,
+      "oi_usd": 15684889.788100002,
+      "oi_chg_pct_vs_prev": 3.030651353425316,
       "source": "okx"
     },
     "TAO": {
-      "price": 148.64,
-      "chg24_pct": -3.67442161881927,
-      "funding_8h_pct": -0.00577290956431,
-      "oi_usd": 9453539.6736,
-      "oi_chg_pct_vs_prev": -1.6475557008311825,
+      "price": 151.87,
+      "chg24_pct": -2.0193548387096745,
+      "funding_8h_pct": 0.01,
+      "oi_usd": 9710336.957600001,
+      "oi_chg_pct_vs_prev": 2.716414093200827,
       "source": "okx"
     },
     "TRX": {
-      "price": 0.26829,
-      "chg24_pct": 0.6641152633948649,
-      "funding_8h_pct": -0.007626774830170001,
-      "oi_usd": 17225454.8169,
-      "oi_chg_pct_vs_prev": -0.7693113708935893,
+      "price": 0.27027,
+      "chg24_pct": 1.1186770428015536,
+      "funding_8h_pct": 0.01,
+      "oi_usd": 17425136.628900006,
+      "oi_chg_pct_vs_prev": 1.1592251938921079,
       "source": "okx"
     }
   },
   "scanner": {
-    "BLESS": {
-      "price": 0.014972,
-      "chg24_pct": -18.9,
-      "funding_8h_pct": null,
-      "oi_usd": null,
+    "ENA": {
+      "price": 0.10539,
+      "chg24_pct": 10.703781512605032,
+      "funding_8h_pct": 0.00120591185467,
+      "oi_usd": 11077928.6274,
       "side": "short",
       "setup": "ج‌۲",
-      "expires": "2026-12-11T11:17:24Z",
-      "source": "gate"
+      "expires": "2026-12-12T11:59:30Z",
+      "source": "okx"
     },
-    "EVAA": {
-      "price": 0.4458,
-      "chg24_pct": -2.74,
+    "FET": {
+      "price": 0.0855,
+      "chg24_pct": -6.862745098039215,
+      "funding_8h_pct": -0.28354129508587,
+      "oi_usd": 1327137.84,
+      "side": "short",
+      "setup": "ر۵۸",
+      "expires": "2026-12-12T11:59:30Z",
+      "source": "okx"
+    },
+    "INJ": {
+      "price": 5.168,
+      "chg24_pct": 2.804853789536503,
+      "funding_8h_pct": -0.041016944354120004,
+      "oi_usd": 4859271.9488,
+      "side": "short",
+      "setup": "ج‌۱",
+      "expires": "2026-12-12T11:59:30Z",
+      "source": "okx"
+    },
+    "RUNE": {
+      "price": 0.4617,
+      "chg24_pct": -4.54,
       "funding_8h_pct": null,
       "oi_usd": null,
       "side": "short",
-      "setup": "ج‌۱",
-      "expires": "2026-12-09T08:09:47Z",
-      "source": "gate"
-    },
-    "PIEVERSE": {
-      "price": 4.1023,
-      "chg24_pct": -5.04,
-      "funding_8h_pct": 0.02624755660229,
-      "oi_usd": 19300816.9171,
-      "side": "long",
-      "setup": "الف‌۳",
-      "expires": "2026-12-10T08:57:06Z",
-      "source": "gate"
-    },
-    "RAY": {
-      "price": 1.1695,
-      "chg24_pct": -2.639027639027644,
-      "funding_8h_pct": -0.04363676578279,
-      "oi_usd": 1800131.824,
-      "side": "short",
       "setup": "ر۵۸",
-      "expires": "2026-12-10T08:57:06Z",
-      "source": "okx"
+      "expires": "2026-12-12T11:59:30Z",
+      "source": "gate"
     }
   }
 }
