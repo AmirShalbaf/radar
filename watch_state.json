@@ -115,7 +115,7 @@
   "mkt_BTC_2026-11-02T00:00:00+00:00": true,
   "stale_2026-11-03": true,
   "SOL": {
-    "last_px": 60.24
+    "last_px": 60.33
   },
   "re_SOL_2026-11-02T00:00:00+00:00": true,
   "stale_2026-11-04": true,
@@ -381,5 +381,18 @@
   "shake_cross_LINK_2026-12-10": true,
   "shake_cross_SUI_2026-12-10": true,
   "shake_cross_ONDO_2026-12-10": true,
-  "event_near_cpi-2026-11": true
+  "event_near_cpi-2026-11": true,
+  "event_result_cpi-2026-11": {
+    "at": "2026-12-10T13:30:00+00:00",
+    "kind": "cpi",
+    "seen": "2026-12-10T14:18:59+00:00",
+    "expected": null,
+    "actual": null,
+    "p0": 48499.9,
+    "p30": 48150.0,
+    "chg30_pct": -0.721,
+    "lo": 47900.0,
+    "hi": 48824.9,
+    "venue": "okx"
+  }
 }
