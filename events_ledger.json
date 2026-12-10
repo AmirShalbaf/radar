@@ -2820,55 +2820,105 @@
    "first_seen": "2026-11-10T07:46:09Z",
    "prices": {
     "BTC": {
-     "before": null,
+     "before": {
+      "close": 50918.4,
+      "candle_open": "2026-12-09T18:00:00Z",
+      "venue": "okx"
+     },
      "h24": null,
      "d7": null
     },
     "SOL": {
-     "before": null,
+     "before": {
+      "close": 62.46,
+      "candle_open": "2026-12-09T18:00:00Z",
+      "venue": "okx"
+     },
      "h24": null,
      "d7": null
     },
     "ETH": {
-     "before": null,
+     "before": {
+      "close": 1513.35,
+      "candle_open": "2026-12-09T18:00:00Z",
+      "venue": "okx"
+     },
      "h24": null,
      "d7": null
     },
     "BNB": {
-     "before": null,
+     "before": {
+      "close": 460.32,
+      "candle_open": "2026-12-09T18:00:00Z",
+      "venue": "okx"
+     },
      "h24": null,
      "d7": null
     },
     "AAVE": {
-     "before": null,
+     "before": {
+      "close": 91.22,
+      "candle_open": "2026-12-09T18:00:00Z",
+      "venue": "okx"
+     },
      "h24": null,
      "d7": null
     },
     "LINK": {
-     "before": null,
+     "before": {
+      "close": 7.476,
+      "candle_open": "2026-12-09T18:00:00Z",
+      "venue": "okx"
+     },
      "h24": null,
      "d7": null
     },
     "SUI": {
-     "before": null,
+     "before": {
+      "close": 0.5969,
+      "candle_open": "2026-12-09T18:00:00Z",
+      "venue": "okx"
+     },
      "h24": null,
      "d7": null
     },
     "ONDO": {
-     "before": null,
+     "before": {
+      "close": 0.2297,
+      "candle_open": "2026-12-09T18:00:00Z",
+      "venue": "okx"
+     },
      "h24": null,
      "d7": null
     },
     "TAO": {
-     "before": null,
+     "before": {
+      "close": 151.17,
+      "candle_open": "2026-12-09T18:00:00Z",
+      "venue": "okx"
+     },
      "h24": null,
      "d7": null
     },
     "TRX": {
-     "before": null,
+     "before": {
+      "close": 0.27132,
+      "candle_open": "2026-12-09T18:00:00Z",
+      "venue": "okx"
+     },
      "h24": null,
      "d7": null
     }
+   },
+   "reaction_30m": {
+    "p0": 50921.1,
+    "p30": 49530.6,
+    "chg30_pct": -2.731,
+    "lo": 49432.9,
+    "hi": 50921.1,
+    "venue": "okx",
+    "seen": "2026-12-09T19:50:00+00:00",
+    "calendar_id": "fomc-2026-12"
    }
   },
   {
@@ -2881,55 +2931,105 @@
    "first_seen": "2026-11-11T07:07:19Z",
    "prices": {
     "BTC": {
-     "before": null,
+     "before": {
+      "close": 48237.0,
+      "candle_open": "2026-12-10T12:00:00Z",
+      "venue": "okx"
+     },
      "h24": null,
      "d7": null
     },
     "SOL": {
-     "before": null,
+     "before": {
+      "close": 60.01,
+      "candle_open": "2026-12-10T12:00:00Z",
+      "venue": "okx"
+     },
      "h24": null,
      "d7": null
     },
     "ETH": {
-     "before": null,
+     "before": {
+      "close": 1473.93,
+      "candle_open": "2026-12-10T12:00:00Z",
+      "venue": "okx"
+     },
      "h24": null,
      "d7": null
     },
     "BNB": {
-     "before": null,
+     "before": {
+      "close": 448.17,
+      "candle_open": "2026-12-10T12:00:00Z",
+      "venue": "okx"
+     },
      "h24": null,
      "d7": null
     },
     "AAVE": {
-     "before": null,
+     "before": {
+      "close": 94.53,
+      "candle_open": "2026-12-10T12:00:00Z",
+      "venue": "okx"
+     },
      "h24": null,
      "d7": null
     },
     "LINK": {
-     "before": null,
+     "before": {
+      "close": 7.413,
+      "candle_open": "2026-12-10T12:00:00Z",
+      "venue": "okx"
+     },
      "h24": null,
      "d7": null
     },
     "SUI": {
-     "before": null,
+     "before": {
+      "close": 0.5969,
+      "candle_open": "2026-12-10T12:00:00Z",
+      "venue": "okx"
+     },
      "h24": null,
      "d7": null
     },
     "ONDO": {
-     "before": null,
+     "before": {
+      "close": 0.2291,
+      "candle_open": "2026-12-10T12:00:00Z",
+      "venue": "okx"
+     },
      "h24": null,
      "d7": null
     },
     "TAO": {
-     "before": null,
+     "before": {
+      "close": 150.59,
+      "candle_open": "2026-12-10T12:00:00Z",
+      "venue": "okx"
+     },
      "h24": null,
      "d7": null
     },
     "TRX": {
-     "before": null,
+     "before": {
+      "close": 0.27137,
+      "candle_open": "2026-12-10T12:00:00Z",
+      "venue": "okx"
+     },
      "h24": null,
      "d7": null
     }
+   },
+   "reaction_30m": {
+    "p0": 48499.9,
+    "p30": 48150.0,
+    "chg30_pct": -0.721,
+    "lo": 47900.0,
+    "hi": 48824.9,
+    "venue": "okx",
+    "seen": "2026-12-10T14:18:59+00:00",
+    "calendar_id": "cpi-2026-11"
    }
   },
   {
