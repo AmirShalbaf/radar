@@ -92,7 +92,15 @@
           "interval": "(75600,)"
         }
       ],
-      "result": null
+      "result": {
+        "close": 46428.5,
+        "venue": "okx",
+        "closed_at": "2026-12-07T00:00:00+00:00",
+        "outcome": "پایین",
+        "p_outcome": 0.28,
+        "brier": 0.7808,
+        "scored_at": "2026-12-13T22:48:01+00:00"
+      }
     }
   ]
 }
