@@ -115,14 +115,14 @@
   "mkt_BTC_2026-11-02T00:00:00+00:00": true,
   "stale_2026-11-03": true,
   "SOL": {
-    "last_px": 57.96
+    "last_px": 57.29
   },
   "re_SOL_2026-11-02T00:00:00+00:00": true,
   "stale_2026-11-04": true,
   "stale_2026-11-05": true,
   "_alert": {
     "orange": {
-      "day": "2026-12-13",
+      "day": "2026-12-14",
       "n": 4
     },
     "repeat": []
@@ -410,5 +410,18 @@
   "shake_cross_LINK_2026-12-13": true,
   "shake_cross_SUI_2026-12-13": true,
   "shake_cross_ONDO_2026-12-13": true,
-  "rebuy_budget_2026-12-13_محتاط": true
+  "rebuy_budget_2026-12-13_محتاط": true,
+  "stale_2026-12-14": true,
+  "re_SOL_2026-12-14T00:00:00+00:00": true,
+  "re_ETH_2026-12-14T00:00:00+00:00": true,
+  "wk_AAVE_2026-12-14T00:00:00+00:00": true,
+  "wk_LINK_2026-12-14T00:00:00+00:00": true,
+  "wk_SUI_2026-12-14T00:00:00+00:00": true,
+  "wk_ONDO_2026-12-14T00:00:00+00:00": true,
+  "shake_cross_AAVE_2026-12-14": true,
+  "shake_cross_LINK_2026-12-14": true,
+  "shake_cross_SUI_2026-12-14": true,
+  "weekly_digest_2026-12-14T00:00:00+00:00": {
+    "sent": "2026-12-14T09:10:00.748275+00:00"
+  }
 }
