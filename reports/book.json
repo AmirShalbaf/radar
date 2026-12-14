@@ -1,15 +1,15 @@
 {
  "version": 1,
- "generated": "2026-12-13T13:53:00+00:00",
+ "generated": "2026-12-14T14:53:59+00:00",
  "capital": {
-  "total": 1383.3138124119,
+  "total": 1382.2805478759,
   "stable_usd": 1135.61630829,
   "incomplete": false,
   "missing": []
  },
  "regime": {
-  "score": -0.4219660763311037,
-  "source": "regime.json، تولید 2026-12-13 13:52 UTC",
+  "score": -0.37823554911210067,
+  "source": "regime.json، تولید 2026-12-14 14:53 UTC",
   "band": "محتاط",
   "stable_target": 25,
   "trade_band": "محتاط",
@@ -18,12 +18,12 @@
   "maxpos": 3
  },
  "trade": {
-  "target_usd": 345.828453102975,
-  "cash": 789.787855187025,
-  "risk_cap": 55.332552496476005,
+  "target_usd": 345.570136968975,
+  "cash": 790.046171321025,
+  "risk_cap": 55.291221915036004,
   "risk_used": 0.0,
-  "risk_left": 55.332552496476005,
-  "cash_after_orders": 789.787855187025,
+  "risk_left": 55.291221915036004,
+  "cash_after_orders": 790.046171321025,
   "orders_usd": 0
  },
  "pos_risk_usd": 0.0,
@@ -37,103 +37,103 @@
    "invalidation": null,
    "weekly_close": null,
    "weekly_closed_at": null,
-   "rsi": 30.7,
-   "rs30": 0.0334
+   "rsi": 31.6,
+   "rs30": 0.0909
   },
   {
    "symbol": "ETH",
    "qty": 5.700000000003619e-05,
-   "price": 1481.78,
-   "value": 0.08446146000005363,
+   "price": 1453.35,
+   "value": 0.0828409500000526,
    "dust": true,
    "invalidation": null,
    "weekly_close": null,
    "weekly_closed_at": null,
-   "rsi": 34.5,
-   "rs30": 0.0657
+   "rsi": 35.9,
+   "rs30": 0.0941
   },
   {
    "symbol": "BNB",
    "qty": 0.000757899999999978,
-   "price": 451.92,
-   "value": 0.34251016799999007,
+   "price": 445.94,
+   "value": 0.3379779259999902,
    "dust": true,
    "invalidation": null,
    "weekly_close": null,
    "weekly_closed_at": null,
-   "rsi": 30.5,
-   "rs30": 0.0151
+   "rsi": 30.4,
+   "rs30": 0.039
   },
   {
    "symbol": "AAVE",
    "qty": 1.04895,
-   "price": 89.84,
-   "value": 94.23766800000001,
+   "price": 89.57,
+   "value": 93.95445149999999,
    "dust": false,
    "invalidation": 106.892,
-   "weekly_close": 85.27,
-   "weekly_closed_at": "2026-12-07T00:00:00+00:00",
-   "rsi": 41.9,
-   "rs30": 0.1019
+   "weekly_close": 90.09,
+   "weekly_closed_at": "2026-12-14T00:00:00+00:00",
+   "rsi": 43.1,
+   "rs30": 0.1626
   },
   {
    "symbol": "LINK",
    "qty": 11.09889,
-   "price": 7.243,
-   "value": 80.38926027000001,
+   "price": 7.217,
+   "value": 80.10068913,
    "dust": false,
    "invalidation": 10.3366,
-   "weekly_close": 7.553,
-   "weekly_closed_at": "2026-12-07T00:00:00+00:00",
-   "rsi": 29.6,
-   "rs30": 0.0326
+   "weekly_close": 7.21,
+   "weekly_closed_at": "2026-12-14T00:00:00+00:00",
+   "rsi": 31.4,
+   "rs30": 0.0851
   },
   {
    "symbol": "SUI",
    "qty": 81.6183,
-   "price": 0.5832,
-   "value": 47.599792560000004,
+   "price": 0.579,
+   "value": 47.2569957,
    "dust": false,
    "invalidation": 0.6843,
-   "weekly_close": 0.5875,
-   "weekly_closed_at": "2026-12-07T00:00:00+00:00",
-   "rsi": 33.2,
-   "rs30": 0.0304
+   "weekly_close": 0.5777,
+   "weekly_closed_at": "2026-12-14T00:00:00+00:00",
+   "rsi": 33.1,
+   "rs30": 0.0987
   },
   {
    "symbol": "ONDO",
    "qty": 115.43866,
-   "price": 0.2152,
-   "value": 24.842399632,
+   "price": 0.2142,
+   "value": 24.726960972,
    "dust": false,
    "invalidation": 0.3478,
-   "weekly_close": 0.2308,
-   "weekly_closed_at": "2026-12-07T00:00:00+00:00",
-   "rsi": 23.9,
-   "rs30": -0.0674
+   "weekly_close": 0.2136,
+   "weekly_closed_at": "2026-12-14T00:00:00+00:00",
+   "rsi": 23.8,
+   "rs30": -0.0083
   },
   {
    "symbol": "TAO",
    "qty": 9.200000000000874e-05,
-   "price": 149.6,
-   "value": 0.013763200000001308,
+   "price": 158.0,
+   "value": 0.014536000000001381,
    "dust": true,
    "invalidation": null,
    "weekly_close": null,
    "weekly_closed_at": null,
-   "rsi": 30.9,
-   "rs30": -0.0057
+   "rsi": 31.6,
+   "rs30": 0.1318
   },
   {
    "symbol": "TRX",
    "qty": 0.6704,
-   "price": 0.2753,
-   "value": 0.18456112,
+   "price": 0.27849,
+   "value": 0.186699696,
    "dust": true,
    "invalidation": null,
    "weekly_close": null,
    "weekly_closed_at": null,
-   "rsi": 37.8,
+   "rsi": 41.6,
    "rs30": 0.1802
   }
  ],
@@ -144,8 +144,8 @@
    "max_qty": 5.481,
    "used": 0.0,
    "exit_at": "2026-11-02T14:57:20+00:00",
-   "weekly_close": 61.19,
-   "weekly_closed_at": "2026-12-07T00:00:00+00:00"
+   "weekly_close": 57.47,
+   "weekly_closed_at": "2026-12-14T00:00:00+00:00"
   },
   {
    "symbol": "ETH",
@@ -153,12 +153,11 @@
    "max_qty": 0.0372,
    "used": 0.0,
    "exit_at": "2026-10-26T07:35:00+00:00",
-   "weekly_close": 1432.05,
-   "weekly_closed_at": "2026-12-07T00:00:00+00:00"
+   "weekly_close": 1470.25,
+   "weekly_closed_at": "2026-12-14T00:00:00+00:00"
   }
  ],
  "actions": [
-  "بودجه آزادشده — باند با هیسترزیس از انقباضی به محتاط؛ هدف ذخیره ۴۰٪ به ۲۵٪. بودجه: 790 دلار؛ فهرست رتبه‌دار در زیربخش «بازخرید با انتخاب کیفی». رادار فقط پیشنهاد می‌دهد — تصمیم با تو",
   "AAVE — خروج کامل. خروج ۱۰۰٪ — بسته هفتگی زیر ابطال",
   "LINK — خروج کامل. خروج ۱۰۰٪ — بسته هفتگی زیر ابطال",
   "SUI — خروج کامل. خروج ۱۰۰٪ — بسته هفتگی زیر ابطال",

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-13T13:54:20+00:00",
+ "generated": "2026-12-14T14:55:13+00:00",
  "rows": [
   {
    "sid": "DCOILBRENTEU",
@@ -13,7 +13,7 @@
    "prev": 98.28,
    "prev_date": "2026-12-01",
    "chg": 3.1339031339031376,
-   "lag_days": 5,
+   "lag_days": 6,
    "why": null
   },
   {
@@ -27,7 +27,7 @@
    "prev": 5.08,
    "prev_date": "2026-12-03",
    "chg": -0.15000000000000036,
-   "lag_days": 3,
+   "lag_days": 4,
    "why": null
   },
   {
@@ -41,7 +41,7 @@
    "prev": 123.9881,
    "prev_date": "2026-11-27",
    "chg": 0.48480459011792654,
-   "lag_days": 9,
+   "lag_days": 10,
    "why": null
   }
  ]
