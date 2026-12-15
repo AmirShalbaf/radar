@@ -1,107 +1,107 @@
 {
  "version": 1,
- "generated": "2026-12-14T14:54:24+00:00",
+ "generated": "2026-12-15T19:52:24+00:00",
  "min_rr": 2.0,
  "candidates": [],
  "rows": [
   {
    "symbol": "SOL",
-   "price": 57.51,
+   "price": 56.26,
    "trend": "نزولی",
    "verdict": "بدون حمایت شناسایی‌شده",
    "rr": null,
    "rr_tactical": null,
    "support": null,
-   "resistance": 62.095396955985194,
+   "resistance": 62.09540963359406,
    "dist_sup_atr": null
   },
   {
    "symbol": "ETH",
-   "price": 1453.09,
+   "price": 1409.36,
    "trend": "نزولی",
    "verdict": "بدون حمایت شناسایی‌شده",
    "rr": null,
    "rr_tactical": null,
    "support": null,
-   "resistance": 1540.0702657218776,
+   "resistance": 1540.0717671394798,
    "dist_sup_atr": null
   },
   {
    "symbol": "BNB",
-   "price": 445.86,
+   "price": 438.44,
    "trend": "نزولی",
    "verdict": "بدون حمایت شناسایی‌شده",
    "rr": null,
    "rr_tactical": null,
    "support": null,
-   "resistance": 512.7726593406593,
+   "resistance": 512.7735299999999,
    "dist_sup_atr": null
   },
   {
    "symbol": "AAVE",
-   "price": 89.48,
+   "price": 86.84,
    "trend": "نزولی",
-   "verdict": "نزدیک سطح",
-   "rr": 0.1525272388260893,
-   "rr_tactical": 1.3611747332557957,
-   "support": 85.17336356003358,
-   "resistance": 90.4299910698339,
-   "dist_sup_atr": 0.5602636755631758
+   "verdict": "روی سطح",
+   "rr": 1.0091419380920181,
+   "rr_tactical": 5.673472368520252,
+   "support": 85.17344033613445,
+   "resistance": 90.4299463759049,
+   "dist_sup_atr": 0.22034355999751926
   },
   {
    "symbol": "LINK",
-   "price": 7.217,
+   "price": 7.131,
    "trend": "نزولی",
    "verdict": "روی سطح",
-   "rr": 1.8553090129638445,
-   "rr_tactical": 9.385094583046182,
-   "support": 7.012661342894394,
-   "resistance": 7.839513323693451,
-   "dist_sup_atr": 0.38938812814220713
+   "rr": 2.827315377386829,
+   "rr_tactical": 15.674982299055303,
+   "support": 7.012655521122166,
+   "resistance": 7.839509199917305,
+   "dist_sup_atr": 0.22371382416084376
   },
   {
    "symbol": "SUI",
-   "price": 0.5789,
+   "price": 0.5467,
    "trend": "نزولی",
-   "verdict": "روی سطح",
-   "rr": 4.146458762173822,
-   "rr_tactical": 10.314174175899074,
-   "support": 0.5768470739000428,
-   "resistance": 0.6330452887537994,
-   "dist_sup_atr": 0.04663505143224076
-  },
-  {
-   "symbol": "ONDO",
-   "price": 0.2141,
-   "trend": "نزولی",
-   "verdict": "نزدیک سطح",
-   "rr": 1.9697824503570123,
-   "rr_tactical": 16.652467316982637,
-   "support": 0.20268997169429845,
-   "resistance": 0.2461593300786548,
-   "dist_sup_atr": 0.586267238839489
-  },
-  {
-   "symbol": "TAO",
-   "price": 158.01,
-   "trend": "نزولی*",
    "verdict": "بدون حمایت شناسایی‌شده",
    "rr": null,
    "rr_tactical": null,
    "support": null,
-   "resistance": 172.03009638554218,
+   "resistance": 0.5768490808037623,
    "dist_sup_atr": null
   },
   {
-   "symbol": "TRX",
-   "price": 0.2785,
+   "symbol": "ONDO",
+   "price": 0.2041,
    "trend": "نزولی",
+   "verdict": "روی سطح",
+   "rr": 6.7321479917580875,
+   "rr_tactical": null,
+   "support": 0.20269008498583568,
+   "resistance": 0.2461594977943672,
+   "dist_sup_atr": 0.07286164286343885
+  },
+  {
+   "symbol": "TAO",
+   "price": 147.01,
+   "trend": "نزولی*",
    "verdict": "نزدیک سطح",
-   "rr": 0.06101640797596318,
-   "rr_tactical": 0.03959468429527829,
-   "support": 0.2743675048436202,
-   "resistance": 0.27885082315694254,
-   "dist_sup_atr": 0.6388516514058812
+   "rr": 1.7095201670606102,
+   "rr_tactical": 14.79414394442921,
+   "support": 135.59068702290077,
+   "resistance": 172.03015212169737,
+   "dist_sup_atr": 0.8875679029733747
+  },
+  {
+   "symbol": "TRX",
+   "price": 0.28028,
+   "trend": "نزولی",
+   "verdict": "روی سطح",
+   "rr": 0.32641066466159346,
+   "rr_tactical": 0.34777728705731803,
+   "support": 0.2772057087763185,
+   "resistance": 0.281793860619469,
+   "dist_sup_atr": 0.491537216527164
   }
  ]
 }
