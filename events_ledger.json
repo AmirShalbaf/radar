@@ -3521,6 +3521,35 @@
      "d7": null
     }
    }
+  },
+  {
+   "id": "unlock:ONDO:2027-01-17",
+   "kind": "unlock",
+   "title": "آزادسازی ONDO",
+   "importance": "high",
+   "at": "2027-01-17T17:00:00Z",
+   "symbol": "ONDO",
+   "tokens": 1710101379.6399999,
+   "pct_circ": 35.1198,
+   "categories": [
+    "insiders",
+    "noncirculating",
+    "privateSale"
+   ],
+   "source": "defillama-datasets emissions/ondo-finance",
+   "first_seen": "2026-12-19T05:46:13Z",
+   "prices": {
+    "ONDO": {
+     "before": null,
+     "h24": null,
+     "d7": null
+    },
+    "BTC": {
+     "before": null,
+     "h24": null,
+     "d7": null
+    }
+   }
   }
  ]
 }
