@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-20T05:40:29+00:00",
+ "generated": "2026-12-21T06:19:23+00:00",
  "rows": [
   {
    "sid": "DCOILBRENTEU",
@@ -27,7 +27,7 @@
    "prev": 4.93,
    "prev_date": "2026-12-10",
    "chg": 0.0600000000000005,
-   "lag_days": 3,
+   "lag_days": 4,
    "why": null
   },
   {
@@ -36,13 +36,13 @@
    "short": "شاخص دلار",
    "unit": "",
    "chg_unit": "pct",
-   "value": 125.1602,
-   "date": "2026-12-11",
-   "prev": 124.5892,
-   "prev_date": "2026-12-04",
-   "chg": 0.4583061774214858,
-   "lag_days": 9,
-   "why": null
+   "value": null,
+   "date": null,
+   "prev": null,
+   "prev_date": null,
+   "chg": null,
+   "lag_days": null,
+   "why": "FRED پاسخ نداد"
   }
  ]
 }
