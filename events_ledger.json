@@ -3423,52 +3423,92 @@
    "first_seen": "2026-11-24T10:27:21Z",
    "prices": {
     "BTC": {
-     "before": null,
+     "before": {
+      "close": 47247.9,
+      "candle_open": "2026-12-23T12:00:00Z",
+      "venue": "okx"
+     },
      "h24": null,
      "d7": null
     },
     "SOL": {
-     "before": null,
+     "before": {
+      "close": 59.09,
+      "candle_open": "2026-12-23T12:00:00Z",
+      "venue": "okx"
+     },
      "h24": null,
      "d7": null
     },
     "ETH": {
-     "before": null,
+     "before": {
+      "close": 1521.96,
+      "candle_open": "2026-12-23T12:00:00Z",
+      "venue": "okx"
+     },
      "h24": null,
      "d7": null
     },
     "BNB": {
-     "before": null,
+     "before": {
+      "close": 452.08,
+      "candle_open": "2026-12-23T12:00:00Z",
+      "venue": "okx"
+     },
      "h24": null,
      "d7": null
     },
     "AAVE": {
-     "before": null,
+     "before": {
+      "close": 90.8,
+      "candle_open": "2026-12-23T12:00:00Z",
+      "venue": "okx"
+     },
      "h24": null,
      "d7": null
     },
     "LINK": {
-     "before": null,
+     "before": {
+      "close": 7.728,
+      "candle_open": "2026-12-23T12:00:00Z",
+      "venue": "okx"
+     },
      "h24": null,
      "d7": null
     },
     "SUI": {
-     "before": null,
+     "before": {
+      "close": 0.5661,
+      "candle_open": "2026-12-23T12:00:00Z",
+      "venue": "okx"
+     },
      "h24": null,
      "d7": null
     },
     "ONDO": {
-     "before": null,
+     "before": {
+      "close": 0.1578,
+      "candle_open": "2026-12-23T12:00:00Z",
+      "venue": "okx"
+     },
      "h24": null,
      "d7": null
     },
     "TAO": {
-     "before": null,
+     "before": {
+      "close": 163.8,
+      "candle_open": "2026-12-23T12:00:00Z",
+      "venue": "okx"
+     },
      "h24": null,
      "d7": null
     },
     "TRX": {
-     "before": null,
+     "before": {
+      "close": 0.28307,
+      "candle_open": "2026-12-23T12:00:00Z",
+      "venue": "okx"
+     },
      "h24": null,
      "d7": null
     }
