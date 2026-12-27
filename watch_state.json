@@ -115,7 +115,7 @@
   "mkt_BTC_2026-11-02T00:00:00+00:00": true,
   "stale_2026-11-03": true,
   "SOL": {
-    "last_px": 61.18
+    "last_px": 59.61
   },
   "re_SOL_2026-11-02T00:00:00+00:00": true,
   "stale_2026-11-04": true,
@@ -509,5 +509,12 @@
   "shake_cross_AAVE_2026-12-27": true,
   "shake_cross_LINK_2026-12-27": true,
   "shake_cross_SUI_2026-12-27": true,
-  "shake_cross_ONDO_2026-12-27": true
+  "shake_cross_ONDO_2026-12-27": true,
+  "lev_heat_ONDO_2026-12-27": {
+    "side": "short",
+    "oi24_pct": 10.5,
+    "funding_8h_pct": -0.018342890365019997,
+    "chg24_pct": -0.39,
+    "at": "2026-12-27T23:15:13+00:00"
+  }
 }
