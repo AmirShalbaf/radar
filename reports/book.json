@@ -1,15 +1,15 @@
 {
  "version": 1,
- "generated": "2026-12-30T07:15:19+00:00",
+ "generated": "2026-12-31T07:19:08+00:00",
  "capital": {
-  "total": 1377.0903315158,
+  "total": 1388.0608288939002,
   "stable_usd": 1135.61630829,
   "incomplete": false,
   "missing": []
  },
  "regime": {
-  "score": -0.23839307762928563,
-  "source": "regime.json، تولید 2026-12-30 07:14 UTC",
+  "score": -0.20319445852088303,
+  "source": "regime.json، تولید 2026-12-31 07:18 UTC",
   "band": "محتاط",
   "stable_target": 25,
   "trade_band": "محتاط",
@@ -18,12 +18,12 @@
   "maxpos": 3
  },
  "trade": {
-  "target_usd": 344.27258287895,
-  "cash": 791.34372541105,
-  "risk_cap": 55.083613260632,
+  "target_usd": 347.01520722347504,
+  "cash": 788.601101066525,
+  "risk_cap": 55.522433155756005,
   "risk_used": 0.0,
-  "risk_left": 55.083613260632,
-  "cash_after_orders": 791.34372541105,
+  "risk_left": 55.522433155756005,
+  "cash_after_orders": 788.601101066525,
   "orders_usd": 0
  },
  "pos_risk_usd": 0.0,
@@ -31,110 +31,110 @@
   {
    "symbol": "SOL",
    "qty": 5.369000000055024e-05,
-   "price": 60.02,
-   "value": 0.0032224738000330255,
+   "price": 61.01,
+   "value": 0.00327562690003357,
    "dust": true,
    "invalidation": null,
    "weekly_close": null,
    "weekly_closed_at": null,
-   "rsi": 44.0,
-   "rs30": 0.0114
+   "rsi": 47.0,
+   "rs30": -0.013
   },
   {
    "symbol": "ETH",
    "qty": 5.700000000003619e-05,
-   "price": 1570.89,
-   "value": 0.08954073000005686,
+   "price": 1644.16,
+   "value": 0.09371712000005951,
    "dust": true,
    "invalidation": null,
    "weekly_close": null,
    "weekly_closed_at": null,
-   "rsi": 47.9,
-   "rs30": 0.1274
+   "rsi": 53.9,
+   "rs30": 0.1337
   },
   {
    "symbol": "BNB",
    "qty": 0.000757899999999978,
-   "price": 458.08,
-   "value": 0.34717883199998995,
+   "price": 475.27,
+   "value": 0.3602071329999895,
    "dust": true,
    "invalidation": null,
    "weekly_close": null,
    "weekly_closed_at": null,
-   "rsi": 42.5,
-   "rs30": 0.0099
+   "rsi": 45.9,
+   "rs30": -0.0151
   },
   {
    "symbol": "AAVE",
    "qty": 1.04895,
-   "price": 91.79,
-   "value": 96.28312050000001,
+   "price": 97.7,
+   "value": 102.482415,
    "dust": false,
    "invalidation": 106.892,
    "weekly_close": 94.33,
    "weekly_closed_at": "2026-12-28T00:00:00+00:00",
-   "rsi": 45.0,
-   "rs30": 0.1435
+   "rsi": 53.6,
+   "rs30": 0.1512
   },
   {
    "symbol": "LINK",
    "qty": 11.09889,
-   "price": 7.459,
-   "value": 82.78662051,
+   "price": 7.755,
+   "value": 86.07189195000001,
    "dust": false,
    "invalidation": 10.3366,
    "weekly_close": 7.707,
    "weekly_closed_at": "2026-12-28T00:00:00+00:00",
-   "rsi": 40.4,
-   "rs30": -0.006
+   "rsi": 45.6,
+   "rs30": 0.0154
   },
   {
    "symbol": "SUI",
    "qty": 81.6183,
-   "price": 0.5537,
-   "value": 45.19205271,
+   "price": 0.5693,
+   "value": 46.465298190000006,
    "dust": false,
    "invalidation": 0.6843,
    "weekly_close": 0.5642,
    "weekly_closed_at": "2026-12-28T00:00:00+00:00",
-   "rsi": 38.7,
-   "rs30": 0.0101
+   "rsi": 40.8,
+   "rs30": -0.0025
   },
   {
    "symbol": "ONDO",
    "qty": 115.43866,
-   "price": 0.1435,
-   "value": 16.565447709999997,
+   "price": 0.1452,
+   "value": 16.761693431999998,
    "dust": false,
    "invalidation": 0.3478,
    "weekly_close": 0.1515,
    "weekly_closed_at": "2026-12-28T00:00:00+00:00",
-   "rsi": 25.3,
-   "rs30": -0.3029
+   "rsi": 26.4,
+   "rs30": -0.3375
   },
   {
    "symbol": "TAO",
    "qty": 9.200000000000874e-05,
-   "price": 163.46,
-   "value": 0.01503832000000143,
+   "price": 153.99,
+   "value": 0.014167080000001346,
    "dust": true,
    "invalidation": null,
    "weekly_close": null,
    "weekly_closed_at": null,
-   "rsi": 55.3,
-   "rs30": 0.0753
+   "rsi": 41.2,
+   "rs30": -0.008
   },
   {
    "symbol": "TRX",
    "qty": 0.6704,
-   "price": 0.2861,
-   "value": 0.19180144000000002,
+   "price": 0.28618,
+   "value": 0.191855072,
    "dust": true,
    "invalidation": null,
    "weekly_close": null,
    "weekly_closed_at": null,
-   "rsi": 53.3,
-   "rs30": 0.1607
+   "rsi": 53.9,
+   "rs30": 0.137
   }
  ],
  "reentry": [

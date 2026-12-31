@@ -3433,7 +3433,11 @@
       "candle_open": "2026-12-24T12:00:00Z",
       "venue": "okx"
      },
-     "d7": null
+     "d7": {
+      "close": 48683.7,
+      "candle_open": "2026-12-30T12:00:00Z",
+      "venue": "okx"
+     }
     },
     "SOL": {
      "before": {
@@ -3446,7 +3450,11 @@
       "candle_open": "2026-12-24T12:00:00Z",
       "venue": "okx"
      },
-     "d7": null
+     "d7": {
+      "close": 60.33,
+      "candle_open": "2026-12-30T12:00:00Z",
+      "venue": "okx"
+     }
     },
     "ETH": {
      "before": {
@@ -3459,7 +3467,11 @@
       "candle_open": "2026-12-24T12:00:00Z",
       "venue": "okx"
      },
-     "d7": null
+     "d7": {
+      "close": 1578.27,
+      "candle_open": "2026-12-30T12:00:00Z",
+      "venue": "okx"
+     }
     },
     "BNB": {
      "before": {
@@ -3472,7 +3484,11 @@
       "candle_open": "2026-12-24T12:00:00Z",
       "venue": "okx"
      },
-     "d7": null
+     "d7": {
+      "close": 460.89,
+      "candle_open": "2026-12-30T12:00:00Z",
+      "venue": "okx"
+     }
     },
     "AAVE": {
      "before": {
@@ -3485,7 +3501,11 @@
       "candle_open": "2026-12-24T12:00:00Z",
       "venue": "okx"
      },
-     "d7": null
+     "d7": {
+      "close": 93.49,
+      "candle_open": "2026-12-30T12:00:00Z",
+      "venue": "okx"
+     }
     },
     "LINK": {
      "before": {
@@ -3498,7 +3518,11 @@
       "candle_open": "2026-12-24T12:00:00Z",
       "venue": "okx"
      },
-     "d7": null
+     "d7": {
+      "close": 7.525,
+      "candle_open": "2026-12-30T12:00:00Z",
+      "venue": "okx"
+     }
     },
     "SUI": {
      "before": {
@@ -3511,7 +3535,11 @@
       "candle_open": "2026-12-24T12:00:00Z",
       "venue": "okx"
      },
-     "d7": null
+     "d7": {
+      "close": 0.562,
+      "candle_open": "2026-12-30T12:00:00Z",
+      "venue": "okx"
+     }
     },
     "ONDO": {
      "before": {
@@ -3524,7 +3552,11 @@
       "candle_open": "2026-12-24T12:00:00Z",
       "venue": "okx"
      },
-     "d7": null
+     "d7": {
+      "close": 0.147,
+      "candle_open": "2026-12-30T12:00:00Z",
+      "venue": "okx"
+     }
     },
     "TAO": {
      "before": {
@@ -3537,7 +3569,11 @@
       "candle_open": "2026-12-24T12:00:00Z",
       "venue": "okx"
      },
-     "d7": null
+     "d7": {
+      "close": 155.27,
+      "candle_open": "2026-12-30T12:00:00Z",
+      "venue": "okx"
+     }
     },
     "TRX": {
      "before": {
@@ -3550,7 +3586,11 @@
       "candle_open": "2026-12-24T12:00:00Z",
       "venue": "okx"
      },
-     "d7": null
+     "d7": {
+      "close": 0.28645,
+      "candle_open": "2026-12-30T12:00:00Z",
+      "venue": "okx"
+     }
     }
    }
   },
@@ -3564,52 +3604,92 @@
    "first_seen": "2026-12-01T16:40:42Z",
    "prices": {
     "BTC": {
-     "before": null,
+     "before": {
+      "close": 48328.7,
+      "candle_open": "2026-12-30T18:00:00Z",
+      "venue": "okx"
+     },
      "h24": null,
      "d7": null
     },
     "SOL": {
-     "before": null,
+     "before": {
+      "close": 58.71,
+      "candle_open": "2026-12-30T18:00:00Z",
+      "venue": "okx"
+     },
      "h24": null,
      "d7": null
     },
     "ETH": {
-     "before": null,
+     "before": {
+      "close": 1559.43,
+      "candle_open": "2026-12-30T18:00:00Z",
+      "venue": "okx"
+     },
      "h24": null,
      "d7": null
     },
     "BNB": {
-     "before": null,
+     "before": {
+      "close": 455.18,
+      "candle_open": "2026-12-30T18:00:00Z",
+      "venue": "okx"
+     },
      "h24": null,
      "d7": null
     },
     "AAVE": {
-     "before": null,
+     "before": {
+      "close": 92.3,
+      "candle_open": "2026-12-30T18:00:00Z",
+      "venue": "okx"
+     },
      "h24": null,
      "d7": null
     },
     "LINK": {
-     "before": null,
+     "before": {
+      "close": 7.357,
+      "candle_open": "2026-12-30T18:00:00Z",
+      "venue": "okx"
+     },
      "h24": null,
      "d7": null
     },
     "SUI": {
-     "before": null,
+     "before": {
+      "close": 0.5408,
+      "candle_open": "2026-12-30T18:00:00Z",
+      "venue": "okx"
+     },
      "h24": null,
      "d7": null
     },
     "ONDO": {
-     "before": null,
+     "before": {
+      "close": 0.1409,
+      "candle_open": "2026-12-30T18:00:00Z",
+      "venue": "okx"
+     },
      "h24": null,
      "d7": null
     },
     "TAO": {
-     "before": null,
+     "before": {
+      "close": 153.17,
+      "candle_open": "2026-12-30T18:00:00Z",
+      "venue": "okx"
+     },
      "h24": null,
      "d7": null
     },
     "TRX": {
-     "before": null,
+     "before": {
+      "close": 0.28602,
+      "candle_open": "2026-12-30T18:00:00Z",
+      "venue": "okx"
+     },
      "h24": null,
      "d7": null
     }
