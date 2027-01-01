@@ -3609,7 +3609,11 @@
       "candle_open": "2026-12-30T18:00:00Z",
       "venue": "okx"
      },
-     "h24": null,
+     "h24": {
+      "close": 49124.5,
+      "candle_open": "2026-12-31T18:00:00Z",
+      "venue": "okx"
+     },
      "d7": null
     },
     "SOL": {
@@ -3618,7 +3622,11 @@
       "candle_open": "2026-12-30T18:00:00Z",
       "venue": "okx"
      },
-     "h24": null,
+     "h24": {
+      "close": 59.17,
+      "candle_open": "2026-12-31T18:00:00Z",
+      "venue": "okx"
+     },
      "d7": null
     },
     "ETH": {
@@ -3627,7 +3635,11 @@
       "candle_open": "2026-12-30T18:00:00Z",
       "venue": "okx"
      },
-     "h24": null,
+     "h24": {
+      "close": 1580.65,
+      "candle_open": "2026-12-31T18:00:00Z",
+      "venue": "okx"
+     },
      "d7": null
     },
     "BNB": {
@@ -3636,7 +3648,11 @@
       "candle_open": "2026-12-30T18:00:00Z",
       "venue": "okx"
      },
-     "h24": null,
+     "h24": {
+      "close": 461.25,
+      "candle_open": "2026-12-31T18:00:00Z",
+      "venue": "okx"
+     },
      "d7": null
     },
     "AAVE": {
@@ -3645,7 +3661,11 @@
       "candle_open": "2026-12-30T18:00:00Z",
       "venue": "okx"
      },
-     "h24": null,
+     "h24": {
+      "close": 93.5,
+      "candle_open": "2026-12-31T18:00:00Z",
+      "venue": "okx"
+     },
      "d7": null
     },
     "LINK": {
@@ -3654,7 +3674,11 @@
       "candle_open": "2026-12-30T18:00:00Z",
       "venue": "okx"
      },
-     "h24": null,
+     "h24": {
+      "close": 7.37,
+      "candle_open": "2026-12-31T18:00:00Z",
+      "venue": "okx"
+     },
      "d7": null
     },
     "SUI": {
@@ -3663,7 +3687,11 @@
       "candle_open": "2026-12-30T18:00:00Z",
       "venue": "okx"
      },
-     "h24": null,
+     "h24": {
+      "close": 0.5453,
+      "candle_open": "2026-12-31T18:00:00Z",
+      "venue": "okx"
+     },
      "d7": null
     },
     "ONDO": {
@@ -3672,7 +3700,11 @@
       "candle_open": "2026-12-30T18:00:00Z",
       "venue": "okx"
      },
-     "h24": null,
+     "h24": {
+      "close": 0.1343,
+      "candle_open": "2026-12-31T18:00:00Z",
+      "venue": "okx"
+     },
      "d7": null
     },
     "TAO": {
@@ -3681,7 +3713,11 @@
       "candle_open": "2026-12-30T18:00:00Z",
       "venue": "okx"
      },
-     "h24": null,
+     "h24": {
+      "close": 156.83,
+      "candle_open": "2026-12-31T18:00:00Z",
+      "venue": "okx"
+     },
      "d7": null
     },
     "TRX": {
@@ -3690,7 +3726,11 @@
       "candle_open": "2026-12-30T18:00:00Z",
       "venue": "okx"
      },
-     "h24": null,
+     "h24": {
+      "close": 0.28657,
+      "candle_open": "2026-12-31T18:00:00Z",
+      "venue": "okx"
+     },
      "d7": null
     }
    }
@@ -3711,12 +3751,20 @@
    "first_seen": "2026-12-02T22:03:47Z",
    "prices": {
     "SUI": {
-     "before": null,
+     "before": {
+      "close": 0.5461,
+      "candle_open": "2027-01-01T01:00:00Z",
+      "venue": "okx"
+     },
      "h24": null,
      "d7": null
     },
     "BTC": {
-     "before": null,
+     "before": {
+      "close": 49183.8,
+      "candle_open": "2027-01-01T01:00:00Z",
+      "venue": "okx"
+     },
      "h24": null,
      "d7": null
     }
@@ -3767,6 +3815,33 @@
    "first_seen": "2026-12-19T05:46:13Z",
    "prices": {
     "ONDO": {
+     "before": null,
+     "h24": null,
+     "d7": null
+    },
+    "BTC": {
+     "before": null,
+     "h24": null,
+     "d7": null
+    }
+   }
+  },
+  {
+   "id": "unlock:SUI:2027-01-30",
+   "kind": "unlock",
+   "title": "آزادسازی SUI",
+   "importance": "medium",
+   "at": "2027-01-30T09:00:00Z",
+   "symbol": "SUI",
+   "tokens": 6069367.0,
+   "pct_circ": 0.1459,
+   "categories": [
+    "noncirculating"
+   ],
+   "source": "defillama-datasets emissions/sui-foundation",
+   "first_seen": "2027-01-01T07:40:08Z",
+   "prices": {
+    "SUI": {
      "before": null,
      "h24": null,
      "d7": null
