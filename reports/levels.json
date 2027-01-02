@@ -1,107 +1,107 @@
 {
  "version": 1,
- "generated": "2027-01-01T07:39:13+00:00",
+ "generated": "2027-01-02T07:05:37+00:00",
  "min_rr": 2.0,
  "candidates": [],
  "rows": [
   {
    "symbol": "SOL",
-   "price": 60.1,
+   "price": 57.49,
    "trend": "نزولی",
-   "verdict": "نزدیک سطح",
-   "rr": 0.7820845295375146,
-   "rr_tactical": 2.414289912560518,
-   "support": 57.27168345323741,
-   "resistance": 62.96832127351665,
-   "dist_sup_atr": 0.8425462183458546
+   "verdict": "روی سطح",
+   "rr": 5.214348824686756,
+   "rr_tactical": null,
+   "support": 57.27168466522678,
+   "resistance": 62.968320057929034,
+   "dist_sup_atr": 0.06557523127102986
   },
   {
    "symbol": "ETH",
-   "price": 1597.88,
+   "price": 1526.91,
    "trend": "نزولی",
    "verdict": "روی سطح",
-   "rr": 0.8502895924154439,
-   "rr_tactical": 1.1832729597008536,
-   "support": 1586.0903037608484,
-   "resistance": 1625.9527013251784,
-   "dist_sup_atr": 0.1388606887167787
+   "rr": 2.3961518503621533,
+   "rr_tactical": 10.067848135371294,
+   "support": 1523.4793840633877,
+   "resistance": 1586.0904221954163,
+   "dist_sup_atr": 0.04032698812187638
   },
   {
    "symbol": "BNB",
-   "price": 462.14,
+   "price": 446.62,
    "trend": "نزولی",
    "verdict": "میانه",
-   "rr": 0.09944377634405024,
-   "rr_tactical": 0.6427991685990817,
-   "support": 407.67193818181823,
-   "resistance": 468.0394436416185,
-   "dist_sup_atr": 2.803960300614597
+   "rr": 0.4890807637450203,
+   "rr_tactical": null,
+   "support": 407.6719650655022,
+   "resistance": 468.0394685466378,
+   "dist_sup_atr": 2.008738188306985
   },
   {
    "symbol": "AAVE",
-   "price": 94.04,
+   "price": 91.04,
    "trend": "نزولی",
    "verdict": "روی سطح",
-   "rr": 3.7940639848158635,
-   "rr_tactical": 3.7285024690851847,
-   "support": 94.03017811704835,
-   "resistance": 100.21119357668172,
-   "dist_sup_atr": 0.001518800349857917
+   "rr": 0.4567459629598839,
+   "rr_tactical": 3.6911864950495414,
+   "support": 88.21916192113461,
+   "resistance": 93.07509876218066,
+   "dist_sup_atr": 0.43137123065213334
   },
   {
    "symbol": "LINK",
-   "price": 7.426,
+   "price": 7.094,
    "trend": "نزولی",
    "verdict": "روی سطح",
-   "rr": 4.480324448774696,
-   "rr_tactical": 16.182102958465162,
-   "support": 7.3996149659863955,
-   "resistance": 8.037780584447745,
-   "dist_sup_atr": 0.05987712704357912
+   "rr": 1.0827969125350578,
+   "rr_tactical": null,
+   "support": 6.92268114573497,
+   "resistance": 7.399626089324618,
+   "dist_sup_atr": 0.38607136334160724
   },
   {
    "symbol": "SUI",
-   "price": 0.5526,
+   "price": 0.5208,
    "trend": "نزولی",
    "verdict": "روی سطح",
-   "rr": 4.7431551487163475,
-   "rr_tactical": 4.447999724650062,
-   "support": 0.551203125,
-   "resistance": 0.6010191458026509,
-   "dist_sup_atr": 0.03963287814195166
+   "rr": 1.2385697042748678,
+   "rr_tactical": null,
+   "support": 0.5050842794759826,
+   "resistance": 0.5512017994858611,
+   "dist_sup_atr": 0.4449437565486086
   },
   {
    "symbol": "ONDO",
-   "price": 0.1384,
+   "price": 0.129,
    "trend": "نزولی",
    "verdict": "بدون حمایت شناسایی‌شده",
    "rr": null,
    "rr_tactical": null,
    "support": null,
-   "resistance": 0.1998374279727606,
+   "resistance": 0.1998373263433814,
    "dist_sup_atr": null
   },
   {
    "symbol": "TAO",
-   "price": 155.05,
+   "price": 147.05,
    "trend": "نزولی*",
    "verdict": "نزدیک سطح",
-   "rr": 0.4285022062262896,
-   "rr_tactical": 2.8012686948290786,
-   "support": 137.54677233429396,
-   "resistance": 163.94223529411767,
-   "dist_sup_atr": 1.3469520260064576
+   "rr": 1.3221620706098447,
+   "rr_tactical": null,
+   "support": 137.5466091954023,
+   "resistance": 163.94276637341156,
+   "dist_sup_atr": 0.7258414712400654
   },
   {
    "symbol": "TRX",
-   "price": 0.28632,
+   "price": 0.2825,
    "trend": "نزولی",
-   "verdict": "نزدیک سطح",
-   "rr": 0.32394301507842027,
-   "rr_tactical": 1.8944940685141853,
-   "support": 0.2817964261555806,
-   "resistance": 0.2881044239631336,
-   "dist_sup_atr": 1.1482593378922128
+   "verdict": "روی سطح",
+   "rr": 4.419635292307906,
+   "rr_tactical": null,
+   "support": 0.28225181145707895,
+   "resistance": 0.2881044233726294,
+   "dist_sup_atr": 0.060837373692312215
   }
  ]
 }

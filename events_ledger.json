@@ -3756,7 +3756,11 @@
       "candle_open": "2027-01-01T01:00:00Z",
       "venue": "okx"
      },
-     "h24": null,
+     "h24": {
+      "close": 0.531,
+      "candle_open": "2027-01-02T01:00:00Z",
+      "venue": "okx"
+     },
      "d7": null
     },
     "BTC": {
@@ -3765,7 +3769,11 @@
       "candle_open": "2027-01-01T01:00:00Z",
       "venue": "okx"
      },
-     "h24": null,
+     "h24": {
+      "close": 47198.9,
+      "candle_open": "2027-01-02T01:00:00Z",
+      "venue": "okx"
+     },
      "d7": null
     }
    }
@@ -3834,12 +3842,39 @@
    "at": "2027-01-30T09:00:00Z",
    "symbol": "SUI",
    "tokens": 6069367.0,
-   "pct_circ": 0.1459,
+   "pct_circ": 0.1452,
    "categories": [
     "noncirculating"
    ],
    "source": "defillama-datasets emissions/sui-foundation",
    "first_seen": "2027-01-01T07:40:08Z",
+   "prices": {
+    "SUI": {
+     "before": null,
+     "h24": null,
+     "d7": null
+    },
+    "BTC": {
+     "before": null,
+     "h24": null,
+     "d7": null
+    }
+   }
+  },
+  {
+   "id": "unlock:SUI:2027-01-31",
+   "kind": "unlock",
+   "title": "آزادسازی SUI",
+   "importance": "medium",
+   "at": "2027-01-31T13:00:00Z",
+   "symbol": "SUI",
+   "tokens": 7083405.264965218,
+   "pct_circ": 0.1695,
+   "categories": [
+    "insiders"
+   ],
+   "source": "defillama-datasets emissions/sui-foundation",
+   "first_seen": "2027-01-02T07:06:29Z",
    "prices": {
     "SUI": {
      "before": null,
